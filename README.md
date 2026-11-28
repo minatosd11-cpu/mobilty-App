@@ -15,3 +15,10 @@ The master spec is "ALIGN — Posture & Mobility App Build Prompt" in the projec
 3. Scan the QR code with your phone camera (iOS) or Expo Go (Android).
 
 > ALIGN is a fitness and education tool, not a medical device or diagnosis.
+
+## Checks
+
+```bash
+npm run typecheck   # TypeScript
+npm test            # safety rule unit tests (Node test runner)
+```
