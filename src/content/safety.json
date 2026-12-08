@@ -1,0 +1,20 @@
+{
+  "disclaimer": "ALIGN is a fitness and education tool, not a medical device or diagnosis.",
+  "screeningQuestions": [
+    { "id": "injury", "text": "Have you had an injury or surgery in the last 6 months?" },
+    { "id": "pregnancy", "text": "Are you pregnant or have you given birth in the last 6 months?" },
+    { "id": "osteoporosis", "text": "Have you been told you have osteoporosis?" },
+    { "id": "spine", "text": "Do you have a diagnosed spine condition?" }
+  ],
+  "redFlags": [
+    { "id": "numbness", "text": "Numbness or weakness in your arms or legs" },
+    { "id": "bladder", "text": "Loss of bladder or bowel control" },
+    { "id": "nightPain", "text": "Severe pain at night" },
+    { "id": "fever", "text": "Fever together with back pain" },
+    { "id": "trauma", "text": "Pain after a fall or accident" },
+    { "id": "weightLoss", "text": "Weight loss you can't explain" }
+  ],
+  "painRule": "Mild discomfort up to 3/10 that settles within 24 hours is OK. Anything sharper: stop that exercise and use the easier version.",
+  "clearanceAdvice": "Based on your answers, please get clearance from a doctor or physiotherapist before you start. You can still look around the app.",
+  "redFlagStop": "Stop training and see a doctor. One or more of these signs needs a medical check before exercise."
+}
