@@ -30,6 +30,7 @@ export default function DayZeroPhoto() {
 
   async function finish() {
     await finishOnboarding(db);
+    router.dismissAll();
     router.replace('/home');
   }
 
@@ -38,7 +39,7 @@ export default function DayZeroPhoto() {
       <Body>
         Take a side photo and a back photo, standing relaxed in fitted clothes. Later photos are compared to these.
       </Body>
-      <Body tone="muted">Photos stay on this phone. They are never uploaded.</Body>
+      <Body tone="muted">Photos stay on this phone. ALIGN never uploads them.</Body>
       {(['side', 'back'] as const).map((v) =>
         taken[v] ? (
           <Image key={v} source={{ uri: taken[v] }} style={{ width: 120, height: 160, borderRadius: 6 }} />

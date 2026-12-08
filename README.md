@@ -7,7 +7,7 @@ The master spec is "ALIGN — Posture & Mobility App Build Prompt" in the projec
 ## Run it on your phone
 
 1. Install **Expo Go** from the App Store or Play Store.
-2. On a computer with Node 20+:
+2. On a computer with Node 22.18+ (needed for `npm test`):
    ```bash
    npm install
    npx expo start

@@ -18,7 +18,7 @@ export const colors = {
 export function Screen({ title, children }: { title: string; children: ReactNode }) {
   return (
     <SafeAreaView style={styles.safe}>
-      <ScrollView contentContainerStyle={styles.scroll}>
+      <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
         <View style={styles.panel}>
           <Text style={styles.header}>[SYSTEM] {title}</Text>
           {children}

@@ -18,7 +18,8 @@ export default function RedFlags() {
     await setRedFlags(db, result);
     if (result === 'blocked') return router.replace('/blocked');
     const profile = await getProfile(db);
-    router.replace(profile.onboardedAt ? '/home' : '/onboarding/target');
+    if (profile.onboardedAt) return router.dismissTo('/home');
+    router.replace('/onboarding/target');
   }
 
   return (
