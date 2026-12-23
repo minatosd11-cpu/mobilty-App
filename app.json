@@ -7,7 +7,8 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "app.align.personal"
     },
     "android": {
       "adaptiveIcon": {
@@ -16,14 +17,19 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "app.align.personal"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
       "expo-router",
-      "expo-sqlite"
+      "expo-sqlite",
+      "expo-audio",
+      ["expo-camera", { "cameraPermission": "ALIGN uses the camera for your progress photos and the optional form check. Nothing leaves this phone.", "recordAudioAndroid": false }],
+      ["expo-image-picker", { "photosPermission": "Pick a progress photo from your phone.", "microphonePermission": false }],
+      ["expo-notifications", { "color": "#3aa8ff" }]
     ],
     "scheme": "align"
   }

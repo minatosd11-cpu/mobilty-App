@@ -1,0 +1,1972 @@
+[
+  {
+    "id": "doorway-pec-stretch",
+    "name": "Doorway chest stretch",
+    "targets": [
+      "rounded-shoulders"
+    ],
+    "muscles": [
+      "Chest"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "holdSec": 30,
+      "restSec": 20
+    },
+    "cues": [
+      "Forearms on the frame, elbows at shoulder height",
+      "Step through until you feel a stretch in the chest",
+      "Keep ribs down and breathe slowly"
+    ],
+    "commonMistakes": [
+      "Arching the low back to get further",
+      "Poking the chin forward"
+    ],
+    "regression": {
+      "text": "Lower your elbows below shoulder height and lean less."
+    },
+    "progression": {
+      "text": "Hold 45 seconds, or do one arm at a time."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "doorway"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "A 3-week trial found that chest stretching reduced the shoulder-to-table distance, and adding lower trapezius work reduced it more.",
+    "source": "trap-pec",
+    "animationId": "doorway-pec-stretch"
+  },
+  {
+    "id": "open-book",
+    "name": "Open book rotation",
+    "targets": [
+      "rounded-shoulders",
+      "upper-back",
+      "general-mobility"
+    ],
+    "muscles": [
+      "Chest",
+      "Upper back"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 20,
+      "perSide": true
+    },
+    "cues": [
+      "Lie on your side, knees bent and stacked",
+      "Open the top arm and let your chest follow",
+      "Breathe out as you open"
+    ],
+    "commonMistakes": [
+      "Letting the top knee lift off",
+      "Forcing the arm to the floor"
+    ],
+    "regression": {
+      "text": "Put a pillow between your knees and open only half way."
+    },
+    "progression": {
+      "text": "Pause for 2 breaths in the open position."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Common in physiotherapy programs. We found no trial of this exercise on its own.",
+    "source": "upper-crossed",
+    "animationId": "open-book"
+  },
+  {
+    "id": "prone-w",
+    "name": "Prone W lift",
+    "targets": [
+      "rounded-shoulders",
+      "upper-back"
+    ],
+    "muscles": [
+      "Lower trapezius",
+      "Upper back"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Forehead on a towel, neck long",
+      "Squeeze the shoulder blades down and back",
+      "Lift the hands and elbows together"
+    ],
+    "commonMistakes": [
+      "Lifting the head and chin",
+      "Shrugging toward the ears"
+    ],
+    "regression": {
+      "text": "Do it standing against a wall instead of lying down."
+    },
+    "progression": {
+      "id": "prone-ytw",
+      "text": "Move on to the Y-T-W series."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Lower and middle trapezius strengthening is part of the programs that improved rounded shoulders in trials.",
+    "source": "trap-pec",
+    "animationId": "prone-w"
+  },
+  {
+    "id": "prone-ytw",
+    "name": "Prone Y-T-W",
+    "targets": [
+      "rounded-shoulders"
+    ],
+    "muscles": [
+      "Lower trapezius",
+      "Middle trapezius",
+      "Rear shoulders"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 6,
+      "restSec": 45
+    },
+    "cues": [
+      "Thumbs point to the ceiling",
+      "Lift from the shoulder blades, not the hands",
+      "Keep your forehead down"
+    ],
+    "commonMistakes": [
+      "Lifting the head and chin",
+      "Swinging the arms up fast"
+    ],
+    "regression": {
+      "id": "prone-w",
+      "text": "Go back to the W only."
+    },
+    "progression": {
+      "text": "Hold each letter for 3 seconds."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Lower trapezius strengthening plus chest stretching beat stretching alone in a 3-week trial.",
+    "source": "trap-pec",
+    "animationId": "prone-ytw"
+  },
+  {
+    "id": "band-pull-apart",
+    "name": "Band pull-apart",
+    "targets": [
+      "rounded-shoulders"
+    ],
+    "muscles": [
+      "Upper back",
+      "Rear shoulders"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 12,
+      "restSec": 45
+    },
+    "cues": [
+      "Arms straight at chest height",
+      "Pull the band apart with your shoulder blades",
+      "Return slowly, count to 3"
+    ],
+    "commonMistakes": [
+      "Leaning back to finish the pull",
+      "Shrugging the shoulders"
+    ],
+    "regression": {
+      "text": "Hold the band wider so it is looser."
+    },
+    "progression": {
+      "text": "Hold the band narrower, or pause 3 seconds at the end."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "In a small 2-week trial (20 adults), shoulder blade strengthening moved the shoulders back more than chest stretching did.",
+    "source": "retraction",
+    "animationId": "band-pull-apart"
+  },
+  {
+    "id": "wall-slide",
+    "name": "Wall slide",
+    "targets": [
+      "rounded-shoulders"
+    ],
+    "muscles": [
+      "Lower trapezius",
+      "Serratus anterior"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Back, head and forearms near the wall",
+      "Slide up only as far as your ribs stay down",
+      "Move slowly, 3 seconds each way"
+    ],
+    "commonMistakes": [
+      "Arching the low back off the wall",
+      "Shrugging hard at the top"
+    ],
+    "regression": {
+      "text": "Slide only half way, or stand a step away from the wall."
+    },
+    "progression": {
+      "text": "Lift the hands off the wall for 2 seconds at the top."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Widely used for shoulder blade control. Direct evidence for posture change is limited.",
+    "source": "upper-crossed",
+    "animationId": "wall-slide"
+  },
+  {
+    "id": "wall-push-up-plus",
+    "name": "Wall push-up plus",
+    "targets": [
+      "rounded-shoulders"
+    ],
+    "muscles": [
+      "Serratus anterior",
+      "Chest"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Body in one straight line",
+      "Push the wall away",
+      "Then push a little more so the shoulder blades spread"
+    ],
+    "commonMistakes": [
+      "Letting the low back sag",
+      "Dropping the head"
+    ],
+    "regression": {
+      "text": "Stand closer to the wall."
+    },
+    "progression": {
+      "id": "push-up-plus",
+      "text": "Move to the floor."
+    },
+    "contraindications": [
+      "Wrist pain when you lean on your hands"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Used to train the serratus anterior, a muscle that is part of most rounded-shoulder programs.",
+    "source": "upper-crossed",
+    "animationId": "wall-push-up-plus"
+  },
+  {
+    "id": "push-up-plus",
+    "name": "Push-up plus",
+    "targets": [
+      "rounded-shoulders"
+    ],
+    "muscles": [
+      "Serratus anterior",
+      "Chest"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 60
+    },
+    "cues": [
+      "Straight line from head to heels",
+      "Lower with control",
+      "At the top, push the floor away"
+    ],
+    "commonMistakes": [
+      "Letting the hips sag",
+      "Looking up and bending the neck"
+    ],
+    "regression": {
+      "id": "wall-push-up-plus",
+      "text": "Go back to the wall."
+    },
+    "progression": {
+      "text": "Add 2 reps per set."
+    },
+    "contraindications": [
+      "Wrist pain when you lean on your hands"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Used to train the serratus anterior, a muscle that is part of most rounded-shoulder programs.",
+    "source": "upper-crossed",
+    "animationId": "push-up-plus"
+  },
+  {
+    "id": "band-external-rotation",
+    "name": "Band external rotation",
+    "targets": [
+      "rounded-shoulders"
+    ],
+    "muscles": [
+      "Rotator cuff",
+      "Rear shoulders"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 12,
+      "restSec": 45
+    },
+    "cues": [
+      "Elbows stay at your sides, bent 90 degrees",
+      "Turn the hands out against the band",
+      "Shoulders stay low"
+    ],
+    "commonMistakes": [
+      "Elbows drifting away from the body",
+      "Leaning back"
+    ],
+    "regression": {
+      "text": "Use a lighter band or loosen your grip."
+    },
+    "progression": {
+      "text": "Pause 3 seconds with the band open."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Common add-on for shoulder control. We found little direct evidence for posture change.",
+    "source": "upper-crossed",
+    "animationId": "band-external-rotation"
+  },
+  {
+    "id": "band-row",
+    "name": "Seated band row",
+    "targets": [
+      "rounded-shoulders",
+      "upper-back"
+    ],
+    "muscles": [
+      "Upper back",
+      "Lower trapezius"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 12,
+      "restSec": 45
+    },
+    "cues": [
+      "Sit tall, band anchored in front of you",
+      "Pull the elbows back past your ribs",
+      "Squeeze, then return slowly"
+    ],
+    "commonMistakes": [
+      "Leaning back with the pull",
+      "Letting the shoulders roll forward"
+    ],
+    "regression": {
+      "text": "Use a lighter band or sit closer to the anchor."
+    },
+    "progression": {
+      "text": "Pause 3 seconds with the elbows back."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "band",
+      "chair"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "In a small 2-week trial (20 adults), shoulder blade strengthening moved the shoulders back more than chest stretching did.",
+    "source": "retraction",
+    "animationId": "band-row"
+  },
+  {
+    "id": "upper-trap-stretch",
+    "name": "Upper trapezius stretch",
+    "targets": [
+      "forward-head"
+    ],
+    "muscles": [
+      "Upper trapezius"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "holdSec": 30,
+      "restSec": 20,
+      "perSide": true
+    },
+    "cues": [
+      "Sit tall and tilt your ear toward your shoulder",
+      "Let the hand rest on your head, do not pull",
+      "Keep the other shoulder low"
+    ],
+    "commonMistakes": [
+      "Lifting the shoulder on the stretched side",
+      "Twisting the body"
+    ],
+    "regression": {
+      "text": "Skip the hand and use only the tilt."
+    },
+    "progression": {
+      "text": "Hold the chair seat with the free hand."
+    },
+    "contraindications": [
+      "Dizziness, or tingling into the arm, when you move your neck"
+    ],
+    "equipment": [
+      "chair"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Part of many forward-head programs. The strengthening part has the stronger evidence.",
+    "source": "fhp-meta",
+    "animationId": "upper-trap-stretch"
+  },
+  {
+    "id": "levator-stretch",
+    "name": "Levator scapulae stretch",
+    "targets": [
+      "forward-head"
+    ],
+    "muscles": [
+      "Back and side of the neck"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "holdSec": 30,
+      "restSec": 20,
+      "perSide": true
+    },
+    "cues": [
+      "Turn your nose toward your armpit",
+      "Nod down until you feel the back of the neck",
+      "Breathe slowly"
+    ],
+    "commonMistakes": [
+      "Rounding the upper back",
+      "Pulling hard on the head"
+    ],
+    "regression": {
+      "text": "Do not use the hand, just turn and nod."
+    },
+    "progression": {
+      "text": "Hold the chair seat with the free hand."
+    },
+    "contraindications": [
+      "Dizziness, or tingling into the arm, when you move your neck"
+    ],
+    "equipment": [
+      "chair"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Part of many forward-head programs. The strengthening part has the stronger evidence.",
+    "source": "fhp-meta",
+    "animationId": "levator-stretch"
+  },
+  {
+    "id": "roller-extension",
+    "name": "Upper back extension on roller",
+    "targets": [
+      "forward-head",
+      "upper-back"
+    ],
+    "muscles": [
+      "Upper back"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 20
+    },
+    "cues": [
+      "Roller across the shoulder blades",
+      "Support your head with your hands",
+      "Lean back over the roller as you breathe out"
+    ],
+    "commonMistakes": [
+      "Lifting the hips and bending from the low back",
+      "Pulling on the neck"
+    ],
+    "regression": {
+      "text": "Use a rolled towel instead of the roller."
+    },
+    "progression": {
+      "text": "Move the roller up or down one level each set."
+    },
+    "contraindications": [
+      "Osteoporosis, unless a clinician has cleared you"
+    ],
+    "equipment": [
+      "roller",
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Used in kyphosis programs. Strengthening seems to matter more than mobility work alone.",
+    "source": "kyphosis",
+    "animationId": "roller-extension"
+  },
+  {
+    "id": "chin-tuck-supine",
+    "name": "Chin tuck, lying down",
+    "targets": [
+      "forward-head"
+    ],
+    "muscles": [
+      "Deep neck flexors"
+    ],
+    "type": "motor-control",
+    "dose": {
+      "sets": 1,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Lie on your back, knees bent",
+      "Slide the chin straight back, make a double chin",
+      "Keep the back of your head on the floor"
+    ],
+    "commonMistakes": [
+      "Nodding down hard toward the chest",
+      "Lifting the head"
+    ],
+    "regression": {
+      "text": "Hold for 3 seconds instead of 5."
+    },
+    "progression": {
+      "id": "chin-tuck-seated",
+      "text": "Do it sitting."
+    },
+    "contraindications": [
+      "Dizziness, or tingling into the arm, when you move your neck"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "A meta-analysis of 7 trials found that exercise can improve the craniovertebral angle.",
+    "source": "fhp-meta",
+    "animationId": "chin-tuck-supine"
+  },
+  {
+    "id": "chin-tuck-seated",
+    "name": "Chin tuck, sitting",
+    "targets": [
+      "forward-head"
+    ],
+    "muscles": [
+      "Deep neck flexors"
+    ],
+    "type": "motor-control",
+    "dose": {
+      "sets": 1,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Sit tall, eyes level",
+      "Slide the head straight back",
+      "Hold and keep breathing"
+    ],
+    "commonMistakes": [
+      "Looking down instead of sliding back",
+      "Leaning the whole body back"
+    ],
+    "regression": {
+      "id": "chin-tuck-supine",
+      "text": "Do it lying down."
+    },
+    "progression": {
+      "id": "chin-tuck-wall",
+      "text": "Do it standing against a wall."
+    },
+    "contraindications": [
+      "Dizziness, or tingling into the arm, when you move your neck"
+    ],
+    "equipment": [
+      "chair"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "A meta-analysis of 7 trials found that exercise can improve the craniovertebral angle.",
+    "source": "fhp-meta",
+    "animationId": "chin-tuck-seated"
+  },
+  {
+    "id": "chin-tuck-wall",
+    "name": "Chin tuck against a wall",
+    "targets": [
+      "forward-head"
+    ],
+    "muscles": [
+      "Deep neck flexors",
+      "Neck extensors"
+    ],
+    "type": "motor-control",
+    "dose": {
+      "sets": 1,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Upper back on the wall, feet a step away",
+      "Slide the head back and press gently",
+      "Keep the chin level"
+    ],
+    "commonMistakes": [
+      "Tipping the head up",
+      "Pressing so hard that you strain"
+    ],
+    "regression": {
+      "id": "chin-tuck-seated",
+      "text": "Do it sitting."
+    },
+    "progression": {
+      "id": "chin-tuck-lift",
+      "text": "Lie down and add a small head lift."
+    },
+    "contraindications": [
+      "Dizziness, or tingling into the arm, when you move your neck"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "A meta-analysis of 7 trials found that exercise can improve the craniovertebral angle.",
+    "source": "fhp-meta",
+    "animationId": "chin-tuck-wall"
+  },
+  {
+    "id": "chin-tuck-lift",
+    "name": "Chin tuck with head lift",
+    "targets": [
+      "forward-head"
+    ],
+    "muscles": [
+      "Deep neck flexors"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 45
+    },
+    "cues": [
+      "Tuck the chin first and keep it tucked",
+      "Lift the head just 2 centimetres",
+      "Lower slowly"
+    ],
+    "commonMistakes": [
+      "Letting the chin poke out",
+      "Lifting the shoulders"
+    ],
+    "regression": {
+      "id": "chin-tuck-wall",
+      "text": "Do it against a wall."
+    },
+    "progression": {
+      "text": "Hold each lift for 8 seconds."
+    },
+    "contraindications": [
+      "Dizziness, or tingling into the arm, when you move your neck"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Deep neck flexor training is a core part of the forward-head programs that worked in trials.",
+    "source": "fhp-meta",
+    "animationId": "chin-tuck-lift"
+  },
+  {
+    "id": "prone-chin-tuck-y",
+    "name": "Prone chin tuck with Y raise",
+    "targets": [
+      "forward-head"
+    ],
+    "muscles": [
+      "Lower trapezius",
+      "Deep neck flexors"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 45
+    },
+    "cues": [
+      "Tuck the chin, forehead just off the floor",
+      "Lift the arms in a Y, thumbs up",
+      "Lower slowly"
+    ],
+    "commonMistakes": [
+      "Looking forward",
+      "Arching the low back"
+    ],
+    "regression": {
+      "text": "Keep your forehead on a towel and lift only the arms."
+    },
+    "progression": {
+      "text": "Hold each lift for 4 seconds."
+    },
+    "contraindications": [
+      "Dizziness, or tingling into the arm, when you move your neck",
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Combines two parts of the trial programs: neck control and shoulder blade strength.",
+    "source": "upper-crossed",
+    "animationId": "prone-chin-tuck-y"
+  },
+  {
+    "id": "cat-cow",
+    "name": "Cat-cow",
+    "targets": [
+      "upper-back",
+      "low-back"
+    ],
+    "muscles": [
+      "Spine"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 15
+    },
+    "cues": [
+      "Hands under shoulders, knees under hips",
+      "Round up as you breathe out",
+      "Lower and lengthen as you breathe in"
+    ],
+    "commonMistakes": [
+      "Rocking back onto the heels",
+      "Forcing the end range"
+    ],
+    "regression": {
+      "text": "Do it sitting with your hands on your thighs."
+    },
+    "progression": {
+      "text": "Move one part of the spine at a time."
+    },
+    "contraindications": [
+      "Wrist pain when you lean on your hands"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "A gentle warm-up. It is not proven to change posture by itself.",
+    "source": "lbp-types",
+    "animationId": "cat-cow"
+  },
+  {
+    "id": "thread-needle",
+    "name": "Thread the needle",
+    "targets": [
+      "upper-back",
+      "general-mobility"
+    ],
+    "muscles": [
+      "Upper back"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "reps": 6,
+      "restSec": 15,
+      "perSide": true
+    },
+    "cues": [
+      "Slide one arm under your chest",
+      "Then open the same arm to the ceiling",
+      "Hips stay over the knees"
+    ],
+    "commonMistakes": [
+      "Sitting back onto the heels",
+      "Moving fast"
+    ],
+    "regression": {
+      "text": "Leave out the opening part."
+    },
+    "progression": {
+      "text": "Pause 2 breaths at each end."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery",
+      "Wrist pain when you lean on your hands"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Common upper back mobility drill. We found no trial of this exercise on its own.",
+    "source": "kyphosis",
+    "animationId": "thread-needle"
+  },
+  {
+    "id": "prone-back-extension",
+    "name": "Prone back extension",
+    "targets": [
+      "upper-back"
+    ],
+    "muscles": [
+      "Back extensors"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Lie face down, arms by your sides",
+      "Lift the chest a few centimetres",
+      "Look at the floor, neck long"
+    ],
+    "commonMistakes": [
+      "Lifting too high from the low back",
+      "Lifting the legs as well"
+    ],
+    "regression": {
+      "text": "Press lightly through your hands to help."
+    },
+    "progression": {
+      "text": "Move your arms out to a T."
+    },
+    "contraindications": [
+      "Low back pain that gets worse when you bend back"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "In a review of 13 studies in adults over 45, 8 reported a better posture measure after exercise. Study quality varied.",
+    "source": "kyphosis",
+    "animationId": "prone-back-extension"
+  },
+  {
+    "id": "hip-flexor-stretch",
+    "name": "Half-kneeling hip flexor stretch",
+    "targets": [
+      "pelvic-tilt"
+    ],
+    "muscles": [
+      "Hip flexors"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "holdSec": 30,
+      "restSec": 20,
+      "perSide": true
+    },
+    "cues": [
+      "Tuck the pelvis under first",
+      "Shift forward only a little",
+      "Squeeze the glute of the back leg"
+    ],
+    "commonMistakes": [
+      "Arching the low back",
+      "Leaning the body forward"
+    ],
+    "regression": {
+      "text": "Put a pillow under the knee and do not shift forward."
+    },
+    "progression": {
+      "text": "Raise the arm on the kneeling side."
+    },
+    "contraindications": [
+      "Knee pain when kneeling"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Small studies report less pelvic tilt right after stretching. Lasting change is uncertain.",
+    "source": "pelvic",
+    "animationId": "hip-flexor-stretch"
+  },
+  {
+    "id": "quad-stretch",
+    "name": "Standing quad stretch",
+    "targets": [
+      "pelvic-tilt"
+    ],
+    "muscles": [
+      "Front of the thigh",
+      "Hip flexors"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "holdSec": 30,
+      "restSec": 20,
+      "perSide": true
+    },
+    "cues": [
+      "Hold a wall for balance",
+      "Knees side by side",
+      "Tuck the pelvis under"
+    ],
+    "commonMistakes": [
+      "Arching the low back",
+      "Pulling the knee out to the side"
+    ],
+    "regression": {
+      "text": "Loop a towel around your ankle."
+    },
+    "progression": {
+      "text": "Let go of the wall."
+    },
+    "contraindications": [
+      "Recent knee surgery"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Used with hip flexor stretching in pelvic tilt programs.",
+    "source": "pelvic",
+    "animationId": "quad-stretch"
+  },
+  {
+    "id": "glute-bridge",
+    "name": "Glute bridge",
+    "targets": [
+      "pelvic-tilt",
+      "low-back"
+    ],
+    "muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 12,
+      "restSec": 45
+    },
+    "cues": [
+      "Tuck the pelvis, then lift",
+      "Push through your heels",
+      "Stop when shoulders, hips and knees line up"
+    ],
+    "commonMistakes": [
+      "Lifting too high and arching the back",
+      "Pushing through the toes"
+    ],
+    "regression": {
+      "text": "Lift only half way."
+    },
+    "progression": {
+      "id": "single-leg-bridge",
+      "text": "Do it with one leg."
+    },
+    "contraindications": [
+      "Pain that spreads below the knee during the movement"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Hip and trunk strengthening is part of exercise programs that show small benefits in low back pain. Evidence for pelvic tilt is weaker.",
+    "source": "lbp-types",
+    "animationId": "glute-bridge"
+  },
+  {
+    "id": "single-leg-bridge",
+    "name": "Single-leg bridge",
+    "targets": [
+      "pelvic-tilt",
+      "low-back"
+    ],
+    "muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 45,
+      "perSide": true
+    },
+    "cues": [
+      "Keep both hips level",
+      "Push through the heel on the floor",
+      "Lower with control"
+    ],
+    "commonMistakes": [
+      "Letting the hips sag",
+      "Arching at the top"
+    ],
+    "regression": {
+      "id": "glute-bridge",
+      "text": "Use both legs."
+    },
+    "progression": {
+      "text": "Hold the top for 4 seconds."
+    },
+    "contraindications": [
+      "Pain that spreads below the knee during the movement"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "A harder version of the bridge. Not tested on its own.",
+    "source": "lbp-types",
+    "animationId": "single-leg-bridge"
+  },
+  {
+    "id": "dead-bug-heel",
+    "name": "Dead bug, heel taps",
+    "targets": [
+      "pelvic-tilt",
+      "low-back"
+    ],
+    "muscles": [
+      "Deep abdominals"
+    ],
+    "type": "motor-control",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 45
+    },
+    "cues": [
+      "Press the low back gently to the floor",
+      "Tap one heel at a time",
+      "Breathe out as you lower"
+    ],
+    "commonMistakes": [
+      "The low back lifting off the floor",
+      "Holding your breath"
+    ],
+    "regression": {
+      "text": "Keep both feet on the floor and lift one at a time."
+    },
+    "progression": {
+      "id": "dead-bug",
+      "text": "Add the arms and straighten the leg."
+    },
+    "contraindications": [
+      "Pain that spreads below the knee during the movement"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Motor control exercise shows small benefits for chronic low back pain. Certainty is low.",
+    "source": "lbp-types",
+    "animationId": "dead-bug-heel"
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead bug",
+    "targets": [
+      "pelvic-tilt",
+      "low-back"
+    ],
+    "muscles": [
+      "Deep abdominals"
+    ],
+    "type": "motor-control",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 45
+    },
+    "cues": [
+      "Low back stays on the floor",
+      "Reach the opposite arm and leg away",
+      "Go only as far as you can control"
+    ],
+    "commonMistakes": [
+      "The low back lifting off the floor",
+      "Moving fast"
+    ],
+    "regression": {
+      "id": "dead-bug-heel",
+      "text": "Go back to heel taps."
+    },
+    "progression": {
+      "text": "Hold each reach for 3 seconds."
+    },
+    "contraindications": [
+      "Pain that spreads below the knee during the movement"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Motor control exercise shows small benefits for chronic low back pain. Certainty is low.",
+    "source": "lbp-types",
+    "animationId": "dead-bug"
+  },
+  {
+    "id": "reverse-crunch",
+    "name": "Reverse crunch",
+    "targets": [
+      "pelvic-tilt"
+    ],
+    "muscles": [
+      "Lower abdominals"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Curl the pelvis toward your ribs",
+      "Lower slowly, count to 3",
+      "Keep your shoulders down"
+    ],
+    "commonMistakes": [
+      "Letting the legs drop and the back arch",
+      "Swinging the legs"
+    ],
+    "regression": {
+      "text": "Curl only until your tailbone lifts."
+    },
+    "progression": {
+      "text": "Pause 3 seconds at the top."
+    },
+    "contraindications": [
+      "Pain that spreads below the knee during the movement"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Abdominal strengthening is part of pelvic tilt programs in small trials.",
+    "source": "pelvic",
+    "animationId": "reverse-crunch"
+  },
+  {
+    "id": "knee-plank",
+    "name": "Knee plank",
+    "targets": [
+      "pelvic-tilt"
+    ],
+    "muscles": [
+      "Abdominals",
+      "Glutes"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "holdSec": 20,
+      "restSec": 40
+    },
+    "cues": [
+      "Elbows under shoulders",
+      "Tuck the pelvis and squeeze the glutes",
+      "Keep breathing"
+    ],
+    "commonMistakes": [
+      "Hips too high",
+      "Holding your breath"
+    ],
+    "regression": {
+      "text": "Do it with your forearms on a table."
+    },
+    "progression": {
+      "id": "rkc-plank",
+      "text": "Lift the knees and squeeze hard."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Abdominal and glute strengthening is part of pelvic tilt programs in small trials.",
+    "source": "pelvic",
+    "animationId": "knee-plank"
+  },
+  {
+    "id": "rkc-plank",
+    "name": "RKC plank",
+    "targets": [
+      "pelvic-tilt"
+    ],
+    "muscles": [
+      "Abdominals",
+      "Glutes",
+      "Thighs"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "holdSec": 20,
+      "restSec": 60
+    },
+    "cues": [
+      "Pull your elbows toward your toes",
+      "Squeeze glutes and thighs hard",
+      "Short breaths, tight body"
+    ],
+    "commonMistakes": [
+      "Letting the hips sag",
+      "Going longer with a loose body"
+    ],
+    "regression": {
+      "id": "knee-plank",
+      "text": "Put your knees down."
+    },
+    "progression": {
+      "text": "Add 5 seconds per set."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Abdominal and glute strengthening is part of pelvic tilt programs in small trials.",
+    "source": "pelvic",
+    "animationId": "rkc-plank"
+  },
+  {
+    "id": "pelvic-tilt-drill",
+    "name": "Posterior pelvic tilt drill",
+    "targets": [
+      "pelvic-tilt"
+    ],
+    "muscles": [
+      "Deep abdominals",
+      "Glutes"
+    ],
+    "type": "motor-control",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 20
+    },
+    "cues": [
+      "Flatten your low back into the floor",
+      "Use your abs, not your legs",
+      "Hold and breathe"
+    ],
+    "commonMistakes": [
+      "Lifting the hips",
+      "Pushing hard with the feet"
+    ],
+    "regression": {
+      "text": "Hold for 2 seconds."
+    },
+    "progression": {
+      "text": "Do it standing against a wall."
+    },
+    "contraindications": [
+      "Pain that spreads below the knee during the movement"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Teaches the control used in the other exercises. Not tested on its own.",
+    "source": "pelvic",
+    "animationId": "pelvic-tilt-drill"
+  },
+  {
+    "id": "knee-to-chest",
+    "name": "Single knee to chest",
+    "targets": [
+      "low-back"
+    ],
+    "muscles": [
+      "Low back",
+      "Glutes"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "holdSec": 20,
+      "restSec": 10,
+      "perSide": true
+    },
+    "cues": [
+      "Pull one knee in gently",
+      "The other foot stays on the floor",
+      "Relax your shoulders"
+    ],
+    "commonMistakes": [
+      "Lifting the head",
+      "Pulling into pain"
+    ],
+    "regression": {
+      "text": "Hold behind the thigh and pull less."
+    },
+    "progression": {
+      "text": "Straighten the other leg on the floor."
+    },
+    "contraindications": [
+      "Pain that spreads below the knee during the movement"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Flexibility exercise ranked well for function in a network meta-analysis, but this exercise was not tested alone.",
+    "source": "lbp-types",
+    "animationId": "knee-to-chest"
+  },
+  {
+    "id": "lying-rotations",
+    "name": "Lying knee rotations",
+    "targets": [
+      "low-back"
+    ],
+    "muscles": [
+      "Low back",
+      "Obliques"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "reps": 8,
+      "restSec": 10
+    },
+    "cues": [
+      "Arms out wide, shoulders down",
+      "Let both knees roll to one side",
+      "Small and slow is fine"
+    ],
+    "commonMistakes": [
+      "Lifting the opposite shoulder",
+      "Dropping the knees fast"
+    ],
+    "regression": {
+      "text": "Roll only a few centimetres."
+    },
+    "progression": {
+      "text": "Pause for 2 breaths on each side."
+    },
+    "contraindications": [
+      "Pain that spreads below the knee during the movement"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "A gentle movement for stiff days. Not tested on its own.",
+    "source": "lbp-types",
+    "animationId": "lying-rotations"
+  },
+  {
+    "id": "bird-dog-leg",
+    "name": "Bird dog, leg only",
+    "targets": [
+      "low-back"
+    ],
+    "muscles": [
+      "Glutes",
+      "Back extensors"
+    ],
+    "type": "motor-control",
+    "dose": {
+      "sets": 2,
+      "reps": 6,
+      "restSec": 45,
+      "perSide": true
+    },
+    "cues": [
+      "Reach one heel straight back",
+      "Hips stay level",
+      "Keep your neck long"
+    ],
+    "commonMistakes": [
+      "Arching the low back",
+      "Looking up"
+    ],
+    "regression": {
+      "text": "Slide the foot along the floor."
+    },
+    "progression": {
+      "id": "bird-dog",
+      "text": "Add the opposite arm."
+    },
+    "contraindications": [
+      "Wrist pain when you lean on your hands"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Motor control exercise shows small benefits for chronic low back pain. Certainty is low.",
+    "source": "lbp-types",
+    "animationId": "bird-dog-leg"
+  },
+  {
+    "id": "bird-dog",
+    "name": "Bird dog",
+    "targets": [
+      "low-back"
+    ],
+    "muscles": [
+      "Glutes",
+      "Back extensors",
+      "Deep abdominals"
+    ],
+    "type": "motor-control",
+    "dose": {
+      "sets": 2,
+      "reps": 6,
+      "restSec": 45,
+      "perSide": true
+    },
+    "cues": [
+      "Reach the opposite arm and leg",
+      "Imagine a cup of water on your low back",
+      "Hold, then return slowly"
+    ],
+    "commonMistakes": [
+      "Arching the low back",
+      "Tipping the hips"
+    ],
+    "regression": {
+      "id": "bird-dog-leg",
+      "text": "Move only the leg."
+    },
+    "progression": {
+      "text": "Hold each reach for 8 seconds."
+    },
+    "contraindications": [
+      "Wrist pain when you lean on your hands"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Motor control exercise shows small benefits for chronic low back pain. Certainty is low.",
+    "source": "lbp-types",
+    "animationId": "bird-dog"
+  },
+  {
+    "id": "curl-up",
+    "name": "Curl-up",
+    "targets": [
+      "low-back"
+    ],
+    "muscles": [
+      "Abdominals"
+    ],
+    "type": "motor-control",
+    "dose": {
+      "sets": 2,
+      "reps": 5,
+      "restSec": 45,
+      "perSide": true
+    },
+    "cues": [
+      "One knee bent, hands under your low back",
+      "Lift the head and shoulders just a little",
+      "Hold and breathe"
+    ],
+    "commonMistakes": [
+      "Curling up too high",
+      "Pulling the chin to the chest"
+    ],
+    "regression": {
+      "text": "Only tighten the abs and do not lift."
+    },
+    "progression": {
+      "text": "Hold each lift for 10 seconds."
+    },
+    "contraindications": [
+      "Dizziness, or tingling into the arm, when you move your neck"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Trunk stability work is part of exercise programs that show small benefits in low back pain.",
+    "source": "lbp-types",
+    "animationId": "curl-up"
+  },
+  {
+    "id": "side-plank-knee",
+    "name": "Side plank on knees",
+    "targets": [
+      "low-back"
+    ],
+    "muscles": [
+      "Obliques",
+      "Hip abductors"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "holdSec": 15,
+      "restSec": 30,
+      "perSide": true
+    },
+    "cues": [
+      "Elbow under shoulder, knees bent",
+      "Lift the hips into a straight line",
+      "Keep breathing"
+    ],
+    "commonMistakes": [
+      "Rolling the chest to the floor",
+      "Shrugging into the shoulder"
+    ],
+    "regression": {
+      "text": "Do it standing with your forearm on a wall."
+    },
+    "progression": {
+      "id": "side-plank",
+      "text": "Straighten the legs."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Trunk stability work is part of exercise programs that show small benefits in low back pain.",
+    "source": "lbp-types",
+    "animationId": "side-plank-knee"
+  },
+  {
+    "id": "side-plank",
+    "name": "Side plank",
+    "targets": [
+      "low-back"
+    ],
+    "muscles": [
+      "Obliques",
+      "Hip abductors"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "holdSec": 20,
+      "restSec": 40,
+      "perSide": true
+    },
+    "cues": [
+      "Straight line from head to feet",
+      "Push the floor away",
+      "Keep breathing"
+    ],
+    "commonMistakes": [
+      "Letting the hips sag",
+      "Rolling forward"
+    ],
+    "regression": {
+      "id": "side-plank-knee",
+      "text": "Bend your knees."
+    },
+    "progression": {
+      "text": "Add 5 seconds per set."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "moderate",
+    "evidenceNote": "Trunk stability work is part of exercise programs that show small benefits in low back pain.",
+    "source": "lbp-types",
+    "animationId": "side-plank"
+  },
+  {
+    "id": "ninety-ninety",
+    "name": "90/90 hip stretch",
+    "targets": [
+      "general-mobility"
+    ],
+    "muscles": [
+      "Hips",
+      "Glutes"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "holdSec": 30,
+      "restSec": 10,
+      "perSide": true
+    },
+    "cues": [
+      "Both knees bent at 90 degrees",
+      "Sit tall, then lean over the front shin",
+      "Lead with the chest"
+    ],
+    "commonMistakes": [
+      "Rounding the back",
+      "Forcing the knee down"
+    ],
+    "regression": {
+      "text": "Sit on a cushion and stay upright."
+    },
+    "progression": {
+      "text": "Lift the back foot off the floor."
+    },
+    "contraindications": [
+      "Hip replacement, unless a clinician has cleared you"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "A common hip mobility drill. We found no trial of this exercise on its own.",
+    "source": "upper-crossed",
+    "animationId": "ninety-ninety"
+  },
+  {
+    "id": "worlds-greatest-stretch",
+    "name": "World's greatest stretch",
+    "targets": [
+      "general-mobility"
+    ],
+    "muscles": [
+      "Hips",
+      "Upper back"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "reps": 5,
+      "restSec": 20,
+      "perSide": true
+    },
+    "cues": [
+      "Long lunge, hand inside the front foot",
+      "Drop the elbow, then open to the ceiling",
+      "Follow your hand with your eyes"
+    ],
+    "commonMistakes": [
+      "Hips drifting up",
+      "Rounding the back"
+    ],
+    "regression": {
+      "text": "Put the back knee on the floor."
+    },
+    "progression": {
+      "text": "Straighten the front leg between reps."
+    },
+    "contraindications": [
+      "Recent shoulder dislocation or surgery"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "A common warm-up. We found no trial of this exercise on its own.",
+    "source": "upper-crossed",
+    "animationId": "worlds-greatest-stretch"
+  },
+  {
+    "id": "ankle-rocks",
+    "name": "Ankle rocks",
+    "targets": [
+      "general-mobility"
+    ],
+    "muscles": [
+      "Calves",
+      "Ankles"
+    ],
+    "type": "mobility",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 10,
+      "perSide": true
+    },
+    "cues": [
+      "Front heel stays on the floor",
+      "Drive the knee over the toes",
+      "Rock slowly"
+    ],
+    "commonMistakes": [
+      "Heel lifting",
+      "Knee falling inward"
+    ],
+    "regression": {
+      "text": "Hold a wall and move less."
+    },
+    "progression": {
+      "text": "Put the front of the foot on a thin book."
+    },
+    "contraindications": [
+      "Recent ankle sprain"
+    ],
+    "equipment": [
+      "mat"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "A common ankle mobility drill.",
+    "source": "upper-crossed",
+    "animationId": "ankle-rocks"
+  },
+  {
+    "id": "chair-squat",
+    "name": "Chair squat",
+    "targets": [
+      "general-mobility"
+    ],
+    "muscles": [
+      "Thighs",
+      "Glutes"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Reach the hips back to the chair",
+      "Knees follow your toes",
+      "Touch the chair and stand up tall"
+    ],
+    "commonMistakes": [
+      "Knees falling inward",
+      "Dropping onto the chair"
+    ],
+    "regression": {
+      "text": "Use a higher seat or push with your hands."
+    },
+    "progression": {
+      "id": "goblet-squat",
+      "text": "Hold a weight and go lower."
+    },
+    "contraindications": [
+      "Knee pain above 3/10 when squatting"
+    ],
+    "equipment": [
+      "chair"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "General strengthening for daily function.",
+    "source": "lbp-types",
+    "animationId": "chair-squat"
+  },
+  {
+    "id": "goblet-squat",
+    "name": "Goblet squat",
+    "targets": [
+      "general-mobility"
+    ],
+    "muscles": [
+      "Thighs",
+      "Glutes"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 60
+    },
+    "cues": [
+      "Hold a weight or full backpack at your chest",
+      "Sit down between your knees",
+      "Heels stay on the floor"
+    ],
+    "commonMistakes": [
+      "Knees falling inward",
+      "Rounding the back at the bottom"
+    ],
+    "regression": {
+      "id": "chair-squat",
+      "text": "Squat to a chair without weight."
+    },
+    "progression": {
+      "text": "Use a slightly heavier weight."
+    },
+    "contraindications": [
+      "Knee pain above 3/10 when squatting"
+    ],
+    "equipment": [
+      "weight"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "General strengthening for daily function.",
+    "source": "lbp-types",
+    "animationId": "goblet-squat"
+  },
+  {
+    "id": "hip-hinge",
+    "name": "Hip hinge",
+    "targets": [
+      "general-mobility"
+    ],
+    "muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "reps": 10,
+      "restSec": 45
+    },
+    "cues": [
+      "Push the hips straight back",
+      "Back stays long, knees soft",
+      "Stand tall by squeezing the glutes"
+    ],
+    "commonMistakes": [
+      "Rounding the back",
+      "Squatting instead of hinging"
+    ],
+    "regression": {
+      "text": "Stand near a wall and touch it with your hips."
+    },
+    "progression": {
+      "text": "Hold a light weight."
+    },
+    "contraindications": [
+      "Pain that spreads below the knee during the movement"
+    ],
+    "equipment": [],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "Teaches safe lifting. General strengthening for daily function.",
+    "source": "lbp-types",
+    "animationId": "hip-hinge"
+  },
+  {
+    "id": "suitcase-carry",
+    "name": "Suitcase carry",
+    "targets": [
+      "general-mobility"
+    ],
+    "muscles": [
+      "Obliques",
+      "Grip"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 2,
+      "holdSec": 30,
+      "restSec": 30,
+      "perSide": true
+    },
+    "cues": [
+      "Carry one bag in one hand",
+      "Stand tall, do not lean",
+      "Slow and steady steps"
+    ],
+    "commonMistakes": [
+      "Leaning toward the bag",
+      "Holding your breath"
+    ],
+    "regression": {
+      "text": "Use a lighter bag."
+    },
+    "progression": {
+      "text": "Use a heavier bag or walk for longer."
+    },
+    "contraindications": [
+      "Back pain above 3/10 when lifting"
+    ],
+    "equipment": [
+      "weight"
+    ],
+    "evidenceTag": "expert-consensus",
+    "evidenceNote": "General strengthening for daily function.",
+    "source": "lbp-types",
+    "animationId": "suitcase-carry"
+  },
+  {
+    "id": "walk",
+    "name": "Easy walk",
+    "targets": [
+      "low-back"
+    ],
+    "muscles": [
+      "Legs",
+      "Heart and lungs"
+    ],
+    "type": "strength",
+    "dose": {
+      "sets": 1,
+      "holdSec": 600,
+      "restSec": 0
+    },
+    "cues": [
+      "A pace where you can still talk",
+      "Let your arms swing",
+      "Build up a few minutes each week"
+    ],
+    "commonMistakes": [
+      "Doing too much on the first day",
+      "Slumping over your phone"
+    ],
+    "regression": {
+      "text": "Split it into two 5-minute walks."
+    },
+    "progression": {
+      "text": "Add 5 minutes when it feels easy."
+    },
+    "contraindications": [
+      "Chest pain or unusual shortness of breath: stop and get medical help"
+    ],
+    "equipment": [],
+    "evidenceTag": "moderate",
+    "evidenceNote": "In a trial of 701 people, a walking and education program delayed the return of low back pain: a median of 208 days against 112.",
+    "source": "walkback",
+    "animationId": "walk"
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "rounded-shoulders",
+    "name": "Rounded shoulders",
+    "mobility": [
+      "doorway-pec-stretch",
+      "open-book"
+    ],
+    "strength": [
+      "scap-raise",
+      "band-pull",
+      "row",
+      "wall-slide",
+      "push-plus",
+      "cuff"
+    ],
+    "habitCues": [
+      "Drop your shoulders away from your ears, three times today.",
+      "Bring your screen up to eye level.",
+      "Each time you stand up, open your chest for one breath."
+    ],
+    "microQuest": [
+      "doorway-pec-stretch",
+      "wall-slide",
+      "band-pull"
+    ],
+    "metrics": [
+      "shoulder-angle",
+      "pec-length"
+    ]
+  },
+  {
+    "id": "forward-head",
+    "name": "Forward head",
+    "mobility": [
+      "upper-trap-stretch",
+      "levator-stretch",
+      "roller-extension"
+    ],
+    "strength": [
+      "chin-tuck",
+      "prone-chin",
+      "scap-raise"
+    ],
+    "habitCues": [
+      "Bring your phone up to your eyes, not your eyes down to the phone.",
+      "Do 3 slow chin tucks at every red light or loading screen.",
+      "Sit back so your upper back touches the chair."
+    ],
+    "microQuest": [
+      "chin-tuck",
+      "upper-trap-stretch",
+      "levator-stretch"
+    ],
+    "metrics": [
+      "cva",
+      "chin-tuck-hold"
+    ]
+  },
+  {
+    "id": "upper-back",
+    "name": "Upper back rounding",
+    "mobility": [
+      "roller-extension",
+      "cat-cow",
+      "thread-needle"
+    ],
+    "strength": [
+      "back-ext",
+      "scap-raise",
+      "row"
+    ],
+    "habitCues": [
+      "Stand against a wall for one minute today.",
+      "Take a break from sitting every 45 minutes.",
+      "Reach both arms overhead when you stand up."
+    ],
+    "microQuest": [
+      "cat-cow",
+      "back-ext",
+      "thread-needle"
+    ],
+    "metrics": [
+      "wall-distance"
+    ]
+  },
+  {
+    "id": "pelvic-tilt",
+    "name": "Anterior pelvic tilt",
+    "mobility": [
+      "hip-flexor-stretch",
+      "quad-stretch"
+    ],
+    "strength": [
+      "bridge",
+      "dead-bug",
+      "reverse-crunch",
+      "plank",
+      "pelvic-control"
+    ],
+    "habitCues": [
+      "When you stand in line, soften your knees and squeeze your glutes once.",
+      "Stand up for one minute every hour.",
+      "Keep your ribs over your hips when you reach up."
+    ],
+    "microQuest": [
+      "hip-flexor-stretch",
+      "pelvic-control",
+      "bridge"
+    ],
+    "metrics": [
+      "pelvic-tilt",
+      "plank-hold"
+    ]
+  },
+  {
+    "id": "low-back",
+    "name": "Low back pain",
+    "mobility": [
+      "cat-cow",
+      "knee-to-chest",
+      "lying-rotations"
+    ],
+    "strength": [
+      "bird-dog",
+      "dead-bug",
+      "curl-up",
+      "side-plank",
+      "bridge"
+    ],
+    "habitCues": [
+      "Change position often. No single posture is the right one.",
+      "Take a short walk today, even 5 minutes counts.",
+      "Hinge at the hips when you pick something up."
+    ],
+    "microQuest": [
+      "cat-cow",
+      "bird-dog",
+      "lying-rotations"
+    ],
+    "metrics": [
+      "pain",
+      "function",
+      "walk-minutes"
+    ],
+    "dailyWalk": true
+  },
+  {
+    "id": "general-mobility",
+    "name": "General mobility",
+    "mobility": [
+      "ninety-ninety",
+      "worlds-greatest-stretch",
+      "ankle-rocks"
+    ],
+    "strength": [
+      "squat",
+      "hinge",
+      "carry"
+    ],
+    "habitCues": [
+      "Sit on the floor for a few minutes tonight.",
+      "Take the stairs once today.",
+      "Squat down to pick things up."
+    ],
+    "microQuest": [
+      "ninety-ninety",
+      "ankle-rocks",
+      "squat"
+    ],
+    "metrics": [
+      "toe-touch",
+      "mobility-score"
+    ]
+  }
+]
