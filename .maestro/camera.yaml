@@ -5,16 +5,21 @@ appId: app.align.personal
 - extendedWaitUntil: { visible: "Train", timeout: 30000 }
 - tapOn: "Train"
 - scrollUntilVisible: { element: "Glute bridge.*", timeout: 60000, centerElement: true }
-- tapOn: "Glute bridge.*"
+- waitForAnimationToEnd: { timeout: 5000 }
+- tapOn: { text: "Glute bridge.*", retryTapIfNoChange: true }
+- extendedWaitUntil: { visible: ".*How to do it|2 × 12 reps", timeout: 15000 }
+- takeScreenshot: exercise-card
 - scrollUntilVisible: { element: "Camera form check", centerElement: true }
-- tapOn: "Camera form check"
+- waitForAnimationToEnd: { timeout: 5000 }
+- tapOn: { text: "Camera form check", retryTapIfNoChange: true }
 - extendedWaitUntil: { visible: "I cannot see you fully.*|Looking good", timeout: 90000 }
 - takeScreenshot: form-check
 - launchApp: { stopApp: true }
 - extendedWaitUntil: { visible: "Progress", timeout: 30000 }
 - tapOn: "Progress"
 - scrollUntilVisible: { element: "Take a side photo", timeout: 60000, centerElement: true }
-- tapOn: "Take a side photo"
+- waitForAnimationToEnd: { timeout: 5000 }
+- tapOn: { text: "Take a side photo", retryTapIfNoChange: true }
 - scrollUntilVisible: { element: "Take now" }
 - extendedWaitUntil: { visible: { text: "Take now", enabled: true }, timeout: 20000 }
 - tapOn: "Take now"

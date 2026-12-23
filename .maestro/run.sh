@@ -14,7 +14,7 @@ for flow in first-day saved camera; do
   else
     status=1
     adb exec-out screencap -p > "screens/$flow-failed.png"
-    echo "::error title=$flow::$( (grep -aE 'FAILED|not visible|Element|Assert' "screens/$flow.log" | head -8; "$HOME/.maestro/bin/maestro" hierarchy 2>/dev/null | grep -oE '"(text|accessibilityText)" *: *"[^"]+"' | cut -d: -f2- | sort -u | head -40) | tr '\n' '|' | head -c 3000)"
+    echo "::error title=$flow::$( (grep -aE 'COMPLETED|FAILED' "screens/$flow.log" | tail -8; "$HOME/.maestro/bin/maestro" hierarchy 2>/dev/null | grep -oE '"(text|accessibilityText)" *: *"[^"]+"' | cut -d: -f2- | sort -u | head -40) | tr '\n' '|' | head -c 3000)"
   fi
 done
 crash=$(adb logcat -d | grep -aE 'FATAL EXCEPTION|ReactNativeJS.*(Error|Exception)|AndroidRuntime.*Exception' | head -5 | tr '\n' '|' | head -c 2000)

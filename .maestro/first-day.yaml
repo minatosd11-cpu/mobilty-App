@@ -26,7 +26,7 @@ appId: app.align.personal
 - tapOn: "Continue"
 - scrollUntilVisible: { element: "Start" }
 - tapOn: "Start"
-- extendedWaitUntil: { visible: "Skip wait", timeout: 10000 }
+- extendedWaitUntil: { visible: "Pause", timeout: 15000 }
 - takeScreenshot: exercise
 - repeat:
     while: { notVisible: "Back to today" }

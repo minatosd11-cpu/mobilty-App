@@ -28,15 +28,24 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
+      # The same app code gives the same APK, so a change to the walk-through or the docs does not build it again.
+      - uses: actions/cache@v4
+        id: apk
+        with:
+          path: ALIGN.apk
+          key: apk-${{ hashFiles('src/**', 'assets/**', 'scripts/**', 'package-lock.json', 'app.json', 'metro.config.js', '.github/workflows/android.yml') }}
       - uses: actions/setup-node@v5
+        if: steps.apk.outputs.cache-hit != 'true'
         with: { node-version: 22, cache: npm }
       - uses: actions/setup-java@v5
+        if: steps.apk.outputs.cache-hit != 'true'
         with: { distribution: temurin, java-version: 17 }
-      - run: npm ci
-      - run: npx expo prebuild --platform android --no-install
+      - if: steps.apk.outputs.cache-hit != 'true'
+        run: npm ci && npx expo prebuild --platform android --no-install
         env: { CI: 1 }
       # x86_64 is only there so the emulator can run the same file.
       - name: Build
+        if: steps.apk.outputs.cache-hit != 'true'
         working-directory: android
         run: |
           set -o pipefail
