@@ -4,17 +4,18 @@ appId: app.align.personal
 - launchApp: { stopApp: true, permissions: { all: allow } }
 - extendedWaitUntil: { visible: "Train", timeout: 30000 }
 - tapOn: "Train"
-- scrollUntilVisible: { element: "Glute bridge.*", timeout: 60000 }
+- scrollUntilVisible: { element: "Glute bridge.*", timeout: 60000, centerElement: true }
 - tapOn: "Glute bridge.*"
-- scrollUntilVisible: { element: "Camera form check" }
+- scrollUntilVisible: { element: "Camera form check", centerElement: true }
 - tapOn: "Camera form check"
 - extendedWaitUntil: { visible: "I cannot see you fully.*|Looking good", timeout: 90000 }
 - takeScreenshot: form-check
 - launchApp: { stopApp: true }
 - extendedWaitUntil: { visible: "Progress", timeout: 30000 }
 - tapOn: "Progress"
-- scrollUntilVisible: { element: "Take a side photo", timeout: 60000 }
+- scrollUntilVisible: { element: "Take a side photo", timeout: 60000, centerElement: true }
 - tapOn: "Take a side photo"
 - scrollUntilVisible: { element: "Take now" }
+- extendedWaitUntil: { visible: { text: "Take now", enabled: true }, timeout: 20000 }
 - tapOn: "Take now"
 - extendedWaitUntil: { visible: "Take a side photo", timeout: 30000 }

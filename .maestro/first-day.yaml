@@ -17,6 +17,8 @@ appId: app.align.personal
 - scrollUntilVisible: { element: "Next" }
 - tapOn: "Next"
 - tapOn: "Skip for now"
+- extendedWaitUntil: { visible: "Don.t allow|Day 1", timeout: 15000 }
+- tapOn: { text: "Don.t allow", optional: true }
 - extendedWaitUntil: { visible: "Day 1", timeout: 15000 }
 - takeScreenshot: today
 - tapOn: ".*5-minute version"
