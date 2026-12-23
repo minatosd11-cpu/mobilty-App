@@ -2,6 +2,10 @@
 # Installs the APK on the running emulator and walks through the app. Results show as notes on the check.
 mkdir -p screens
 adb install -r ALIGN.apk || { echo "::error title=Install::The APK did not install"; exit 1; }
+# The emulator's own launcher can be slow after boot. Its "isn't responding" window must not cover the app.
+adb shell settings put global hide_error_dialogs 1
+adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null
+sleep 20
 adb logcat -c
 status=0
 for flow in first-day saved camera; do
