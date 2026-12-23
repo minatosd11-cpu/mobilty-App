@@ -1,0 +1,153 @@
+[
+  {
+    "id": "chin-tuck",
+    "name": "Chin Tuck",
+    "levels": [
+      "chin-tuck-supine",
+      "chin-tuck-seated",
+      "chin-tuck-wall",
+      "chin-tuck-lift"
+    ]
+  },
+  {
+    "id": "prone-chin",
+    "name": "Hawk Raise",
+    "levels": [
+      "prone-chin-tuck-y"
+    ]
+  },
+  {
+    "id": "scap-raise",
+    "name": "Wing Raise",
+    "levels": [
+      "prone-w",
+      "prone-ytw"
+    ]
+  },
+  {
+    "id": "band-pull",
+    "name": "Band Break",
+    "levels": [
+      "band-pull-apart"
+    ]
+  },
+  {
+    "id": "wall-slide",
+    "name": "Wall Glide",
+    "levels": [
+      "wall-slide"
+    ]
+  },
+  {
+    "id": "push-plus",
+    "name": "Force Push",
+    "levels": [
+      "wall-push-up-plus",
+      "push-up-plus"
+    ]
+  },
+  {
+    "id": "cuff",
+    "name": "Gate Opener",
+    "levels": [
+      "band-external-rotation"
+    ]
+  },
+  {
+    "id": "row",
+    "name": "Iron Row",
+    "levels": [
+      "band-row"
+    ]
+  },
+  {
+    "id": "back-ext",
+    "name": "Rising Spine",
+    "levels": [
+      "prone-back-extension"
+    ]
+  },
+  {
+    "id": "bridge",
+    "name": "Bridge",
+    "levels": [
+      "glute-bridge",
+      "single-leg-bridge"
+    ]
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead Bug",
+    "levels": [
+      "dead-bug-heel",
+      "dead-bug"
+    ]
+  },
+  {
+    "id": "reverse-crunch",
+    "name": "Core Curl",
+    "levels": [
+      "reverse-crunch"
+    ]
+  },
+  {
+    "id": "plank",
+    "name": "Iron Plank",
+    "levels": [
+      "knee-plank",
+      "rkc-plank"
+    ]
+  },
+  {
+    "id": "pelvic-control",
+    "name": "Pelvic Control",
+    "levels": [
+      "pelvic-tilt-drill"
+    ]
+  },
+  {
+    "id": "bird-dog",
+    "name": "Bird Dog",
+    "levels": [
+      "bird-dog-leg",
+      "bird-dog"
+    ]
+  },
+  {
+    "id": "curl-up",
+    "name": "Curl-Up",
+    "levels": [
+      "curl-up"
+    ]
+  },
+  {
+    "id": "side-plank",
+    "name": "Side Guard",
+    "levels": [
+      "side-plank-knee",
+      "side-plank"
+    ]
+  },
+  {
+    "id": "squat",
+    "name": "Squat",
+    "levels": [
+      "chair-squat",
+      "goblet-squat"
+    ]
+  },
+  {
+    "id": "hinge",
+    "name": "Hinge",
+    "levels": [
+      "hip-hinge"
+    ]
+  },
+  {
+    "id": "carry",
+    "name": "Carry",
+    "levels": [
+      "suitcase-carry"
+    ]
+  }
+]

@@ -4,11 +4,13 @@ import { useSQLiteContext } from 'expo-sqlite';
 import { Body, Button, Screen, YesNo } from '../../components/ui';
 import safety from '../../content/safety.json';
 import { redFlagResult } from '../../safety/rules';
-import { getProfile, setRedFlags } from '../../db/db';
+import { setRedFlags } from '../../db/db';
+import { usePlayer } from '../../state/player';
 
 /** Screen 3: red flags. Any "yes" blocks training. Also reachable from home to re-check. */
 export default function RedFlags() {
   const db = useSQLiteContext();
+  const { profile, refresh } = usePlayer();
   const [answers, setAnswers] = useState<Record<string, boolean>>(
     Object.fromEntries(safety.redFlags.map((f) => [f.id, false])),
   );
@@ -16,8 +18,8 @@ export default function RedFlags() {
 
   async function next() {
     await setRedFlags(db, result);
+    await refresh();
     if (result === 'blocked') return router.replace('/blocked');
-    const profile = await getProfile(db);
     if (profile.onboardedAt) return router.dismissTo('/home');
     router.replace('/onboarding/target');
   }

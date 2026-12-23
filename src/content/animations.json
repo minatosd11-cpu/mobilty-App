@@ -1,0 +1,613 @@
+{
+  "doorway-pec-stretch": {
+    "view2": "front",
+    "hands": "world",
+    "props": [{"t": "door", "x": 8}],
+    "start": "front",
+    "glow": ["chest"],
+    "base": {"hl": [8, 152, -44], "hr": [8, 152, 44], "el": [-0.4, -1, 0.6], "er": [-0.4, -1, 0.6], "al": [-26, 6, -9], "ar": [14, 6, 9], "p": [-10, 87, 0]},
+    "keys": [
+      {"label": "Lean in", "sec": 3, "breath": "out", "work": true, "pose": {"p": [4, 86, 0]}},
+      {"label": "Hold", "sec": 5, "breath": "easy", "work": true, "pose": {"p": [4, 86, 0]}},
+      {"label": "Ease back", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"l": 16, "n": -28, "hd": 20}
+  },
+  "open-book": {
+    "view2": "top",
+    "hands": "world",
+    "mirror": true,
+    "start": "top",
+    "glow": ["chest", "spine"],
+    "base": {"p": [0, 14, 0], "r": 174, "roll": -90, "hr": [-44, 5, 60], "hl": [-44, 14, 50], "ar": [42, 5, 40], "al": [42, 16, 40], "el": [0, 0, 1], "er": [0, -1, 0], "n": 0, "hd": 0},
+    "keys": [
+      {"label": "Lift", "sec": 2, "breath": "in", "work": true, "pose": {"w": 25, "ht": 25, "hl": [-44, 66, 14]}},
+      {"label": "Open", "sec": 2, "breath": "out", "work": true, "pose": {"w": 70, "ht": 40, "hl": [-46, 16, -48]}},
+      {"label": "Hold", "sec": 3, "breath": "easy", "work": true, "pose": {"w": 70, "ht": 40, "hl": [-46, 16, -48]}},
+      {"label": "Close", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"al": [60, 42, 20], "kl": [0.4, 0, 1]}
+  },
+  "prone-w": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["lowerTraps", "upperBack"],
+    "base": {"p": [0, 10, 0], "r": 0, "n": 6, "hd": -6, "al": [-83, 7, -9], "ar": [-83, 7, 9], "fl": 190, "fr": 190, "kl": [1, 0, 0], "kr": [1, 0, 0], "el": [-0.1, -1, 0.6], "er": [-0.1, -1, 0.6], "hl": [4, 14, 26], "hr": [4, 14, 26]},
+    "keys": [
+      {"label": "Lift", "sec": 2, "breath": "out", "work": true, "pose": {"hl": [-9, 12, 24], "hr": [-9, 12, 24], "sh": -4, "b": 5}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"hl": [-9, 12, 24], "hr": [-9, 12, 24], "sh": -4, "b": 5}},
+      {"label": "Lower", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"n": 34, "se": 7, "l": 12}
+  },
+  "prone-ytw": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["lowerTraps", "upperBack", "rearShoulders"],
+    "base": {"p": [0, 10, 0], "r": 0, "n": 6, "hd": -6, "al": [-83, 7, -9], "ar": [-83, 7, 9], "fl": 190, "fr": 190, "kl": [1, 0, 0], "kr": [1, 0, 0], "el": [0.2, 0, 1], "er": [0.2, 0, 1], "hl": [5, 38, 36], "hr": [5, 38, 36]},
+    "keys": [
+      {"label": "Y lift", "sec": 2, "breath": "out", "work": true, "pose": {"hl": [-7, 40, 36], "hr": [-7, 40, 36], "b": 4}},
+      {"label": "Lower", "sec": 1, "breath": "in", "pose": {"hl": [4, 20, 48], "hr": [4, 20, 48]}},
+      {"label": "T lift", "sec": 2, "breath": "out", "work": true, "pose": {"hl": [-9, 2, 53], "hr": [-9, 2, 53], "sh": -4, "b": 4}},
+      {"label": "Lower", "sec": 1, "breath": "in", "pose": {"hl": [4, 8, 40], "hr": [4, 8, 40]}},
+      {"label": "W lift", "sec": 2, "breath": "out", "work": true, "pose": {"hl": [-9, 12, 24], "hr": [-9, 12, 24], "sh": -4, "b": 5, "el": [-0.1, -1, 0.6], "er": [-0.1, -1, 0.6]}},
+      {"label": "Lower", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"n": 34, "se": 7, "l": 12}
+  },
+  "band-pull-apart": {
+    "view2": "front",
+    "hands": "body",
+    "props": [{"t": "band", "from": "handL", "to": "handR"}],
+    "start": "front",
+    "glow": ["upperBack", "rearShoulders"],
+    "base": {"hl": [50, 2, 2], "hr": [50, 2, 2], "el": [-0.2, -0.7, 0.7], "er": [-0.2, -0.7, 0.7]},
+    "keys": [
+      {"label": "Pull", "sec": 2, "breath": "out", "work": true, "pose": {"hl": [10, 0, 49], "hr": [10, 0, 49], "sh": -5}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"hl": [10, 0, 49], "hr": [10, 0, 49], "sh": -5}},
+      {"label": "Return", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"se": 8, "l": 12, "n": -26, "hd": 18}
+  },
+  "wall-slide": {
+    "view2": "front",
+    "hands": "body",
+    "props": [{"t": "wall", "x": -13}],
+    "start": "front",
+    "glow": ["lowerTraps", "serratus", "upperTraps"],
+    "base": {"p": [0, 86, 0], "al": [14, 6, -10], "ar": [14, 6, 10], "n": -2, "hd": 2, "el": [-0.1, -1, 0.4], "er": [-0.1, -1, 0.4], "hl": [-4, 16, 30], "hr": [-4, 16, 30]},
+    "keys": [
+      {"label": "Slide up", "sec": 3, "breath": "in", "work": true, "pose": {"hl": [-4, 46, 24], "hr": [-4, 46, 24]}},
+      {"label": "Hold", "sec": 1, "breath": "easy", "work": true, "pose": {"hl": [-4, 46, 24], "hr": [-4, 46, 24]}},
+      {"label": "Slide down", "sec": 3, "breath": "out", "work": true, "pose": {"hl": [-4, 10, 30], "hr": [-4, 10, 30]}},
+      {"label": "Reset", "sec": 1, "breath": "easy", "pose": {}}
+    ],
+    "wrong": {"l": 16, "se": 6, "n": -24, "hd": 18}
+  },
+  "wall-push-up-plus": {
+    "view2": "front",
+    "hands": "world",
+    "props": [{"t": "wall", "x": 53}],
+    "glow": ["serratus", "chest"],
+    "base": {"p": [-16, 86, 0], "r": 73, "al": [-42, 6, -10], "ar": [-42, 6, 10], "hl": [49, 126, -19], "hr": [49, 126, 19], "el": [-0.3, -1, 0.5], "er": [-0.3, -1, 0.5], "n": 0, "hd": 0},
+    "keys": [
+      {"label": "Lower", "sec": 3, "breath": "in", "pose": {"p": [-7, 87, 0], "r": 67}},
+      {"label": "Push", "sec": 2, "breath": "out", "work": true, "pose": {}},
+      {"label": "Push more", "sec": 1, "breath": "out", "work": true, "pose": {"sh": 7}},
+      {"label": "Hold", "sec": 1, "breath": "easy", "work": true, "pose": {"sh": 7}},
+      {"label": "Reset", "sec": 1, "breath": "easy", "pose": {}}
+    ],
+    "wrong": {"l": 18, "n": -28}
+  },
+  "push-up-plus": {
+    "view2": "front",
+    "hands": "world",
+    "glow": ["serratus", "chest"],
+    "base": {"p": [0, 37, 0], "r": 20, "hl": [45, 3, -20], "hr": [45, 3, 20], "el": [-0.5, -0.2, 0.6], "er": [-0.5, -0.2, 0.6], "al": [-77, 17, -8], "ar": [-77, 17, 8], "fl": -80, "fr": -80, "n": 2, "hd": 0},
+    "keys": [
+      {"label": "Lower", "sec": 3, "breath": "in", "pose": {"p": [1, 24, 0], "r": 7}},
+      {"label": "Push", "sec": 2, "breath": "out", "work": true, "pose": {}},
+      {"label": "Push more", "sec": 1, "breath": "out", "work": true, "pose": {"sh": 7}},
+      {"label": "Hold", "sec": 1, "breath": "easy", "work": true, "pose": {"sh": 7}},
+      {"label": "Reset", "sec": 1, "breath": "easy", "pose": {}}
+    ],
+    "wrong": {"l": 20, "n": -26}
+  },
+  "band-external-rotation": {
+    "view2": "front",
+    "hands": "body",
+    "props": [{"t": "band", "from": "handL", "to": "handR"}],
+    "start": "front",
+    "glow": ["rearShoulders"],
+    "base": {"hl": [25, -28, 1], "hr": [25, -28, 1], "el": [-0.4, -1, 0.1], "er": [-0.4, -1, 0.1]},
+    "keys": [
+      {"label": "Open", "sec": 2, "breath": "out", "work": true, "pose": {"hl": [13, -28, 24], "hr": [13, -28, 24], "sh": -3}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"hl": [13, -28, 24], "hr": [13, -28, 24], "sh": -3}},
+      {"label": "Return", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"se": 8, "l": 10, "el": [-0.2, -0.4, 1], "er": [-0.2, -0.4, 1]}
+  },
+  "band-row": {
+    "view2": "front",
+    "hands": "world",
+    "props": [{"t": "chair", "x": 0, "y": 44}, {"t": "band", "from": "handL", "to": [92, 88, 0]}, {"t": "band", "from": "handR", "to": [92, 88, 0]}],
+    "glow": ["upperBack", "lowerTraps"],
+    "base": {"p": [0, 53, 0], "al": [40, 6, -10], "ar": [40, 6, 10], "hl": [52, 92, -9], "hr": [52, 92, 9], "el": [-1, -0.8, 0.2], "er": [-1, -0.8, 0.2]},
+    "keys": [
+      {"label": "Row", "sec": 2, "breath": "out", "work": true, "pose": {"hl": [14, 84, -22], "hr": [14, 84, 22], "sh": -5}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"hl": [14, 84, -22], "hr": [14, 84, 22], "sh": -5}},
+      {"label": "Return", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"r": 108, "se": 8, "n": -30, "hd": 10}
+  },
+  "upper-trap-stretch": {
+    "view2": "front",
+    "hands": "world",
+    "mirror": true,
+    "props": [{"t": "chair", "x": 0, "y": 44}],
+    "start": "front",
+    "glow": ["upperTraps", "neckSide"],
+    "base": {"p": [0, 53, 0], "al": [40, 6, -10], "ar": [40, 6, 10], "hl": [34, 56, -10], "hr": [-4, 45, 20], "el": [-1, -0.6, 0.4], "er": [-1, -0.6, 0.4]},
+    "keys": [
+      {"label": "Tilt", "sec": 3, "breath": "out", "work": true, "pose": {"q": 34, "hl": [3, 121, 3], "el": [0.2, 0.4, 1]}},
+      {"label": "Hold", "sec": 5, "breath": "easy", "work": true, "pose": {"q": 34, "hl": [3, 121, 3], "el": [0.2, 0.4, 1]}},
+      {"label": "Return", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"se": 9, "w": -14}
+  },
+  "levator-stretch": {
+    "view2": "front",
+    "hands": "world",
+    "mirror": true,
+    "props": [{"t": "chair", "x": 0, "y": 44}],
+    "start": "front",
+    "glow": ["neckSide", "upperTraps"],
+    "base": {"p": [0, 53, 0], "al": [40, 6, -10], "ar": [40, 6, 10], "hl": [34, 56, -10], "hr": [-4, 45, 20], "el": [-1, -0.6, 0.4], "er": [-1, -0.6, 0.4]},
+    "keys": [
+      {"label": "Turn and nod", "sec": 3, "breath": "out", "work": true, "pose": {"ht": 42, "n": -34, "q": 14, "hd": -8, "hl": [7, 118, -1], "el": [0.6, 0.3, 1]}},
+      {"label": "Hold", "sec": 5, "breath": "easy", "work": true, "pose": {"ht": 42, "n": -34, "q": 14, "hd": -8, "hl": [7, 118, -1], "el": [0.6, 0.3, 1]}},
+      {"label": "Return", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"b": -26, "se": 6}
+  },
+  "roller-extension": {
+    "view2": "top",
+    "hands": "body",
+    "props": [{"t": "roller", "at": [-28, 7, 0]}],
+    "glow": ["spine", "chest"],
+    "base": {"p": [0, 13, 0], "r": 172, "l": -12, "b": -10, "n": -22, "hd": 6, "al": [46, 6, -10], "ar": [46, 6, 10], "hl": [4, 22, -10], "hr": [4, 22, -10], "el": [0.7, 0.7, 0.7], "er": [0.7, 0.7, 0.7]},
+    "keys": [
+      {"label": "Extend", "sec": 3, "breath": "out", "work": true, "pose": {"b": 24, "n": -6}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"b": 24, "n": -6}},
+      {"label": "Curl up", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"p": [0, 28, 0], "r": 196, "l": 0, "n": -40}
+  },
+  "chin-tuck-supine": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["neckFront"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -18, "hd": 22, "el": [0.1, 0, 1], "er": [0.1, 0, 1], "al": [46, 6, -9], "ar": [46, 6, 9], "hl": [-5, -50, 8], "hr": [-5, -50, 8]},
+    "keys": [
+      {"label": "Tuck", "sec": 2, "breath": "out", "work": true, "pose": {"n": -3, "hd": -6}},
+      {"label": "Hold", "sec": 5, "breath": "easy", "work": true, "pose": {"n": -3, "hd": -6}},
+      {"label": "Release", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"n": -34, "hd": -14}
+  },
+  "chin-tuck-seated": {
+    "view2": "front",
+    "hands": "world",
+    "props": [{"t": "chair", "x": 0, "y": 44}],
+    "glow": ["neckFront"],
+    "base": {"p": [0, 53, 0], "al": [40, 6, -10], "ar": [40, 6, 10], "hl": [34, 56, -10], "hr": [34, 56, 10], "el": [-1, -0.6, 0.4], "er": [-1, -0.6, 0.4], "n": -34, "hd": 34},
+    "keys": [
+      {"label": "Tuck", "sec": 2, "breath": "out", "work": true, "pose": {"n": -4, "hd": 0}},
+      {"label": "Hold", "sec": 5, "breath": "easy", "work": true, "pose": {"n": -4, "hd": 0}},
+      {"label": "Release", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"n": -46, "hd": -14}
+  },
+  "chin-tuck-wall": {
+    "view2": "front",
+    "hands": "body",
+    "props": [{"t": "wall", "x": -14}],
+    "glow": ["neckFront", "upperBack"],
+    "base": {"p": [0, 87, 0], "al": [12, 6, -9], "ar": [12, 6, 9], "n": -30, "hd": 30},
+    "keys": [
+      {"label": "Tuck", "sec": 2, "breath": "out", "work": true, "pose": {"n": -3, "hd": -1}},
+      {"label": "Press", "sec": 5, "breath": "easy", "work": true, "pose": {"n": -3, "hd": -1}},
+      {"label": "Release", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"n": 14, "hd": 18}
+  },
+  "chin-tuck-lift": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["neckFront"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -3, "hd": 2, "el": [0.1, 0, 1], "er": [0.1, 0, 1], "al": [46, 6, -9], "ar": [46, 6, 9], "hl": [-5, -50, 8], "hr": [-5, -50, 8]},
+    "keys": [
+      {"label": "Tuck", "sec": 2, "breath": "out", "work": true, "pose": {"n": -3, "hd": -10}},
+      {"label": "Lift", "sec": 1, "breath": "out", "work": true, "pose": {"n": -20, "hd": -12}},
+      {"label": "Hold", "sec": 4, "breath": "easy", "work": true, "pose": {"n": -20, "hd": -12}},
+      {"label": "Lower", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"n": -36, "hd": 30, "b": -14}
+  },
+  "prone-chin-tuck-y": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["lowerTraps", "neckFront"],
+    "base": {"p": [0, 10, 0], "r": 0, "n": -10, "hd": 8, "al": [-83, 7, -9], "ar": [-83, 7, 9], "fl": 190, "fr": 190, "kl": [1, 0, 0], "kr": [1, 0, 0], "el": [0.2, 0, 1], "er": [0.2, 0, 1], "hl": [5, 38, 36], "hr": [5, 38, 36]},
+    "keys": [
+      {"label": "Tuck", "sec": 1, "breath": "out", "work": true, "pose": {"n": 2, "hd": -4}},
+      {"label": "Lift", "sec": 2, "breath": "out", "work": true, "pose": {"hl": [-7, 40, 36], "hr": [-7, 40, 36], "b": 5, "n": 4, "hd": -4}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"hl": [-7, 40, 36], "hr": [-7, 40, 36], "b": 5, "n": 4, "hd": -4}},
+      {"label": "Lower", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"n": 38, "hd": 12, "l": 10}
+  },
+  "cat-cow": {
+    "view2": "top",
+    "hands": "world",
+    "glow": ["spine", "abs"],
+    "base": {"p": [0, 48, 0], "r": 11, "n": 0, "hd": 0, "al": [-41, 5, -9], "ar": [-41, 5, 9], "fl": 188, "fr": 188, "hl": [43, 3, -17], "hr": [43, 3, 17], "el": [-0.2, -0.6, 0.6], "er": [-0.2, -0.6, 0.6]},
+    "keys": [
+      {"label": "Round", "sec": 3, "breath": "out", "work": true, "pose": {"r": 28, "l": -24, "b": -30, "n": -24, "p": [0, 47, 0]}},
+      {"label": "Arch", "sec": 3, "breath": "in", "work": true, "pose": {"r": -8, "l": 16, "b": 16, "n": 18, "p": [1, 47, 0]}}
+    ],
+    "wrong": {"al": [-41, 5, -9], "p": [-22, 42, 0]}
+  },
+  "thread-needle": {
+    "view2": "front",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["spine", "upperBack"],
+    "base": {"p": [0, 48, 0], "r": 11, "n": 0, "hd": 0, "al": [-41, 5, -9], "ar": [-41, 5, 9], "fl": 188, "fr": 188, "hl": [43, 3, -17], "hr": [43, 3, 17], "el": [-0.2, -0.6, 0.6], "er": [-0.2, -0.6, 0.6]},
+    "keys": [
+      {"label": "Thread", "sec": 3, "breath": "out", "work": true, "pose": {"r": -6, "w": -48, "hr": [34, 6, -50], "er": [0, -0.4, -1], "ht": -20, "hl": [56, 3, -16]}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"r": -6, "w": -48, "hr": [34, 6, -50], "er": [0, -0.4, -1], "ht": -20, "hl": [56, 3, -16]}},
+      {"label": "Open", "sec": 3, "breath": "in", "work": true, "pose": {"w": 42, "hr": [40, 104, 40], "er": [-1, 0, 0], "ht": 30}},
+      {"label": "Return", "sec": 2, "breath": "out", "pose": {}}
+    ],
+    "wrong": {"p": [-24, 40, 0]}
+  },
+  "prone-back-extension": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["spine", "lowBack"],
+    "base": {"p": [0, 10, 0], "r": 0, "n": 6, "hd": -6, "al": [-83, 7, -9], "ar": [-83, 7, 9], "fl": 190, "fr": 190, "kl": [1, 0, 0], "kr": [1, 0, 0], "hl": [2, -49, 8], "hr": [2, -49, 8]},
+    "keys": [
+      {"label": "Lift", "sec": 2, "breath": "in", "work": true, "pose": {"l": 9, "b": 12, "hl": [-9, -48, 8], "hr": [-9, -48, 8], "sh": -3}},
+      {"label": "Hold", "sec": 3, "breath": "easy", "work": true, "pose": {"l": 9, "b": 12, "hl": [-9, -48, 8], "hr": [-9, -48, 8], "sh": -3}},
+      {"label": "Lower", "sec": 3, "breath": "out", "pose": {}}
+    ],
+    "wrong": {"l": 30, "n": 38, "al": [-79, 26, -9], "ar": [-79, 26, 9]}
+  },
+  "hip-flexor-stretch": {
+    "view2": "front",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["hipFlexor", "glutes"],
+    "base": {"p": [0, 50, 0], "al": [-40, 5, -9], "ar": [42, 6, 10], "fl": 185, "hl": [40, 54, -2], "hr": [40, 56, 10], "kl": [1, 0, 0], "r": 84, "el": [-0.6, -0.6, 0.8], "er": [-0.6, -0.6, 0.8]},
+    "keys": [
+      {"label": "Tuck pelvis", "sec": 2, "breath": "out", "work": true, "pose": {"r": 93, "l": -4}},
+      {"label": "Shift", "sec": 3, "breath": "out", "work": true, "pose": {"p": [12, 46, 0], "r": 93, "l": -4, "hl": [46, 52, -2], "hr": [46, 54, 10]}},
+      {"label": "Hold", "sec": 5, "breath": "easy", "work": true, "pose": {"p": [12, 46, 0], "r": 93, "l": -4, "hl": [46, 52, -2], "hr": [46, 54, 10]}},
+      {"label": "Return", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"l": 26, "r": 78}
+  },
+  "quad-stretch": {
+    "view2": "front",
+    "hands": "world",
+    "mirror": true,
+    "props": [{"t": "wall", "x": 40}],
+    "glow": ["quads", "hipFlexor"],
+    "base": {"hl": [36, 116, -24], "hr": [2, 60, 18], "p": [0, 88, 0]},
+    "keys": [
+      {"label": "Bend", "sec": 3, "breath": "in", "work": true, "pose": {"ar": [-14, 68, 10], "fr": 140, "hr": [-15, 66, 16]}},
+      {"label": "Hold", "sec": 5, "breath": "easy", "work": true, "pose": {"ar": [-16, 72, 10], "fr": 140, "hr": [-17, 70, 16]}},
+      {"label": "Lower", "sec": 3, "breath": "out", "pose": {}}
+    ],
+    "wrong": {"l": 22, "r": 80, "kr": [1, 0.4, 0.6]}
+  },
+  "glute-bridge": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["glutes", "hamstrings"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -4, "hd": 4, "el": [0.1, 0, 1], "er": [0.1, 0, 1], "al": [36, 6, -9], "ar": [36, 6, 9], "hl": [-5, -50, 8], "hr": [-5, -50, 8]},
+    "keys": [
+      {"label": "Lift", "sec": 2, "breath": "out", "work": true, "pose": {"p": [-7, 34, 0], "r": 212, "n": -34, "hd": 4}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"p": [-7, 34, 0], "r": 212, "n": -34, "hd": 4}},
+      {"label": "Lower", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"p": [-7, 43, 0], "r": 192, "b": 50, "n": -60}
+  },
+  "single-leg-bridge": {
+    "view2": "top",
+    "hands": "body",
+    "mirror": true,
+    "glow": ["glutes", "hamstrings"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -4, "hd": 4, "el": [0.1, 0, 1], "er": [0.1, 0, 1], "al": [58, 50, -9], "ar": [36, 6, 9], "hl": [-5, -50, 8], "hr": [-5, -50, 8], "fl": 60},
+    "keys": [
+      {"label": "Lift", "sec": 2, "breath": "out", "work": true, "pose": {"p": [-7, 34, 0], "r": 212, "n": -34, "hd": 4, "al": [66, 72, -9]}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"p": [-7, 34, 0], "r": 212, "n": -34, "hd": 4, "al": [66, 72, -9]}},
+      {"label": "Lower", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"p": [-3, 20, 0], "r": 194, "n": -14}
+  },
+  "dead-bug-heel": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["abs"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -4, "hd": 4, "el": [-0.2, -0.3, 1], "er": [-0.2, -0.3, 1], "al": [40, 51, -9], "ar": [40, 51, 9], "hl": [50, 2, 0], "hr": [50, 2, 0], "fl": 20, "fr": 20},
+    "keys": [
+      {"label": "Tap heel", "sec": 3, "breath": "out", "work": true, "pose": {"ar": [46, 8, 9], "fr": 20}},
+      {"label": "Return", "sec": 2, "breath": "in", "pose": {}},
+      {"label": "Other heel", "sec": 3, "breath": "out", "work": true, "pose": {"al": [46, 8, -9], "fl": 20}},
+      {"label": "Return", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"r": 152, "b": 44, "n": -10}
+  },
+  "dead-bug": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["abs"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -4, "hd": 4, "el": [-0.2, -0.3, 1], "er": [-0.2, -0.3, 1], "al": [40, 51, -9], "ar": [40, 51, 9], "hl": [50, 2, 0], "hr": [50, 2, 0], "fl": 20, "fr": 20},
+    "keys": [
+      {"label": "Reach", "sec": 3, "breath": "out", "work": true, "pose": {"ar": [80, 16, 9], "fr": 60, "hl": [8, 52, 4]}},
+      {"label": "Return", "sec": 2, "breath": "in", "pose": {}},
+      {"label": "Other side", "sec": 3, "breath": "out", "work": true, "pose": {"al": [80, 16, -9], "fl": 60, "hr": [8, 52, 4]}},
+      {"label": "Return", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"r": 152, "b": 44, "n": -10}
+  },
+  "reverse-crunch": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["abs"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -4, "hd": 4, "el": [0.1, 0, 1], "er": [0.1, 0, 1], "al": [40, 51, -9], "ar": [40, 51, 9], "hl": [-5, -50, 8], "hr": [-5, -50, 8], "fl": 20, "fr": 20},
+    "keys": [
+      {"label": "Curl", "sec": 2, "breath": "out", "work": true, "pose": {"p": [-3, 20, 0], "r": 214, "l": -8, "b": -22, "al": [6, 72, -9], "ar": [6, 72, 9]}},
+      {"label": "Hold", "sec": 1, "breath": "easy", "work": true, "pose": {"p": [-3, 20, 0], "r": 214, "l": -8, "b": -22, "al": [6, 72, -9], "ar": [6, 72, 9]}},
+      {"label": "Lower", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"p": [0, 9, 0], "l": 0, "al": [72, 34, -9], "ar": [72, 34, 9], "r": 152, "b": 44, "n": -10}
+  },
+  "knee-plank": {
+    "view2": "top",
+    "hands": "world",
+    "glow": ["abs", "glutes"],
+    "base": {"p": [0, 24, 0], "r": 5, "n": 4, "hd": -4, "hl": [69, 3, -14], "hr": [69, 3, 14], "el": [0.6, -1, 0.2], "er": [0.6, -1, 0.2], "al": [-60, 30, -8], "ar": [-60, 30, 8], "fl": 150, "fr": 150},
+    "keys": [
+      {"label": "Brace", "sec": 2, "breath": "in", "pose": {}},
+      {"label": "Hold", "sec": 6, "breath": "easy", "work": true, "pose": {"l": -5}},
+      {"label": "Relax", "sec": 2, "breath": "out", "pose": {}}
+    ],
+    "wrong": {"p": [0, 42, 0], "r": -12}
+  },
+  "rkc-plank": {
+    "view2": "top",
+    "hands": "world",
+    "glow": ["abs", "glutes", "quads"],
+    "base": {"p": [0, 25, 0], "r": 5, "n": 4, "hd": -4, "hl": [69, 3, -14], "hr": [69, 3, 14], "el": [0.6, -1, 0.2], "er": [0.6, -1, 0.2], "al": [-81, 17, -8], "ar": [-81, 17, 8], "fl": -80, "fr": -80},
+    "keys": [
+      {"label": "Squeeze", "sec": 2, "breath": "in", "pose": {"l": -6, "r": 8}},
+      {"label": "Hold", "sec": 6, "breath": "easy", "work": true, "pose": {"l": -6, "r": 8}},
+      {"label": "Relax", "sec": 2, "breath": "out", "pose": {}}
+    ],
+    "wrong": {"p": [0, 14, 0], "r": 16}
+  },
+  "pelvic-tilt-drill": {
+    "view2": "top",
+    "hands": "body",
+    "glow": ["abs", "glutes"],
+    "base": {"p": [0, 10, 0], "r": 180, "n": -4, "hd": 4, "el": [0.1, 0, 1], "er": [0.1, 0, 1], "al": [46, 6, -9], "ar": [46, 6, 9], "hl": [-5, -50, 8], "hr": [-5, -50, 8], "l": 6},
+    "keys": [
+      {"label": "Flatten back", "sec": 2, "breath": "out", "work": true, "pose": {"l": -8, "r": 184}},
+      {"label": "Hold", "sec": 4, "breath": "easy", "work": true, "pose": {"l": -8, "r": 184}},
+      {"label": "Release", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"p": [-3, 26, 0], "r": 202, "l": 0, "n": -22}
+  },
+  "knee-to-chest": {
+    "view2": "top",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["lowBack", "glutes"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -4, "hd": 4, "el": [0.1, 0, 1], "er": [0.1, 0, 1], "al": [46, 6, -9], "ar": [46, 6, 9], "hl": [-20, 12, -14], "hr": [-20, 12, 14]},
+    "keys": [
+      {"label": "Pull in", "sec": 3, "breath": "out", "work": true, "pose": {"ar": [18, 48, 8], "fr": 20, "kr": [1, 0.7, 0.1], "hr": [-12, 46, 14], "hl": [-12, 46, 2]}},
+      {"label": "Hold", "sec": 5, "breath": "easy", "work": true, "pose": {"ar": [18, 48, 8], "fr": 20, "kr": [1, 0.7, 0.1], "hr": [-12, 46, 14], "hl": [-12, 46, 2]}},
+      {"label": "Lower", "sec": 3, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"n": -40, "b": -16}
+  },
+  "lying-rotations": {
+    "view2": "top",
+    "hands": "body",
+    "start": "top",
+    "glow": ["lowBack", "obliques"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -4, "hd": 4, "el": [0, -1, 0], "er": [0, -1, 0], "al": [46, 6, -9], "ar": [46, 6, 9], "hl": [-3, 6, 52], "hr": [-3, 6, 52]},
+    "keys": [
+      {"label": "To the left", "sec": 3, "breath": "out", "work": true, "pose": {"al": [44, 6, -26], "ar": [44, 8, -12], "kl": [0.5, 0, 1], "kr": [0.5, 0, -1]}},
+      {"label": "Centre", "sec": 2, "breath": "in", "pose": {}},
+      {"label": "To the right", "sec": 3, "breath": "out", "work": true, "pose": {"ar": [44, 6, 26], "al": [44, 8, 12], "kr": [0.5, 0, 1], "kl": [0.5, 0, -1]}},
+      {"label": "Centre", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"w": 26}
+  },
+  "bird-dog-leg": {
+    "view2": "top",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["glutes", "lowBack"],
+    "base": {"p": [0, 48, 0], "r": 11, "n": 0, "hd": 0, "al": [-41, 5, -9], "ar": [-41, 5, 9], "fl": 188, "fr": 188, "hl": [43, 3, -17], "hr": [43, 3, 17], "el": [-0.2, -0.6, 0.6], "er": [-0.2, -0.6, 0.6]},
+    "keys": [
+      {"label": "Reach leg", "sec": 3, "breath": "out", "work": true, "pose": {"al": [-83, 46, -9], "fl": 185}},
+      {"label": "Hold", "sec": 3, "breath": "easy", "work": true, "pose": {"al": [-83, 46, -9], "fl": 185}},
+      {"label": "Return", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"l": 18, "n": 30}
+  },
+  "bird-dog": {
+    "view2": "top",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["glutes", "lowBack", "abs"],
+    "base": {"p": [0, 48, 0], "r": 11, "n": 0, "hd": 0, "al": [-41, 5, -9], "ar": [-41, 5, 9], "fl": 188, "fr": 188, "hl": [43, 3, -17], "hr": [43, 3, 17], "el": [-0.2, -0.6, 0.6], "er": [-0.2, -0.6, 0.6]},
+    "keys": [
+      {"label": "Reach", "sec": 3, "breath": "out", "work": true, "pose": {"al": [-83, 46, -9], "fl": 185, "hr": [97, 62, 17]}},
+      {"label": "Hold", "sec": 4, "breath": "easy", "work": true, "pose": {"al": [-83, 46, -9], "fl": 185, "hr": [97, 62, 17]}},
+      {"label": "Return", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"l": 18, "n": 30}
+  },
+  "curl-up": {
+    "view2": "top",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["abs"],
+    "base": {"p": [0, 9, 0], "r": 180, "n": -4, "hd": 4, "el": [0.1, 0, 1], "er": [0.1, 0, 1], "al": [82, 7, -9], "ar": [46, 6, 9], "hl": [-18, 3, -9], "hr": [-18, 3, 9], "fl": 80},
+    "keys": [
+      {"label": "Lift", "sec": 2, "breath": "out", "work": true, "pose": {"b": -13, "n": -6}},
+      {"label": "Hold", "sec": 5, "breath": "easy", "work": true, "pose": {"b": -13, "n": -6}},
+      {"label": "Lower", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"n": -46, "b": -24}
+  },
+  "side-plank-knee": {
+    "view2": "top",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["obliques", "hips"],
+    "base": {"p": [0, 14, 0], "r": 34, "roll": -90, "hl": [45, 3, 26], "hr": [2, 42, 6], "el": [0, -0.2, 1], "er": [-0.6, 0, 1], "al": [-34, 6, -30], "ar": [-34, 14, -30], "n": 0, "hd": 0},
+    "keys": [
+      {"label": "Lift", "sec": 2, "breath": "out", "work": true, "pose": {"p": [0, 26, 0], "r": 24}},
+      {"label": "Hold", "sec": 6, "breath": "easy", "work": true, "pose": {"p": [0, 26, 0], "r": 24}},
+      {"label": "Lower", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"w": -40}
+  },
+  "side-plank": {
+    "view2": "top",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["obliques", "hips"],
+    "base": {"p": [0, 14, 0], "r": 34, "roll": -90, "hl": [45, 3, 26], "hr": [2, 42, 6], "el": [0, -0.2, 1], "er": [-0.6, 0, 1], "al": [-79, 7, 0], "ar": [-79, 15, 2], "n": 0, "hd": 0},
+    "keys": [
+      {"label": "Lift", "sec": 2, "breath": "out", "work": true, "pose": {"p": [0, 33, 0], "r": 18}},
+      {"label": "Hold", "sec": 6, "breath": "easy", "work": true, "pose": {"p": [0, 33, 0], "r": 18}},
+      {"label": "Lower", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"p": [0, 16, 0], "r": 32}
+  },
+  "ninety-ninety": {
+    "view2": "front",
+    "hands": "world",
+    "mirror": true,
+    "start": "front",
+    "glow": ["hips", "glutes"],
+    "base": {"p": [0, 10, 0], "r": 88, "ar": [34, 5, -14], "kr": [0.3, 0, 1], "al": [-30, 5, -34], "kl": [0.5, 0, 1], "hl": [36, 4, -26], "hr": [36, 4, 26], "fr": 0, "fl": 180},
+    "keys": [
+      {"label": "Fold", "sec": 3, "breath": "out", "work": true, "pose": {"r": 62, "hl": [56, 4, -20], "hr": [56, 4, 20]}},
+      {"label": "Hold", "sec": 4, "breath": "easy", "work": true, "pose": {"r": 62, "hl": [56, 4, -20], "hr": [56, 4, 20]}},
+      {"label": "Sit tall", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"b": -40, "n": -30}
+  },
+  "worlds-greatest-stretch": {
+    "view2": "front",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["hipFlexor", "spine", "glutes"],
+    "base": {"p": [0, 44, 0], "r": 26, "al": [-74, 16, -9], "fl": -75, "ar": [50, 6, 16], "hl": [50, 3, -14], "hr": [54, 3, 2], "n": 0, "hd": 0},
+    "keys": [
+      {"label": "Elbow down", "sec": 3, "breath": "out", "work": true, "pose": {"p": [2, 38, 0], "r": 14, "hr": [52, 14, 4]}},
+      {"label": "Rotate up", "sec": 3, "breath": "in", "work": true, "pose": {"w": -68, "hr": [42, 112, 34], "er": [0, 0, 1], "ht": -30}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"w": -68, "hr": [42, 112, 34], "er": [0, 0, 1], "ht": -30}},
+      {"label": "Return", "sec": 2, "breath": "out", "pose": {}}
+    ],
+    "wrong": {"p": [-6, 60, 0], "b": -26}
+  },
+  "ankle-rocks": {
+    "view2": "front",
+    "hands": "world",
+    "mirror": true,
+    "glow": ["calves"],
+    "base": {"p": [0, 50, 0], "al": [-40, 5, -9], "ar": [36, 6, 10], "fl": 185, "hl": [40, 54, -2], "hr": [40, 56, 10], "kl": [1, 0, 0], "r": 86, "el": [-0.6, -0.6, 0.8], "er": [-0.6, -0.6, 0.8]},
+    "keys": [
+      {"label": "Rock forward", "sec": 2, "breath": "out", "work": true, "pose": {"p": [14, 46, 0], "hl": [54, 50, -2], "hr": [54, 52, 10]}},
+      {"label": "Hold", "sec": 2, "breath": "easy", "work": true, "pose": {"p": [14, 46, 0], "hl": [54, 50, -2], "hr": [54, 52, 10]}},
+      {"label": "Back", "sec": 2, "breath": "in", "pose": {}}
+    ],
+    "wrong": {"kr": [1, 0, -0.9], "fr": -20}
+  },
+  "chair-squat": {
+    "view2": "front",
+    "hands": "body",
+    "props": [{"t": "chair", "x": -28, "y": 43}],
+    "glow": ["quads", "glutes"],
+    "base": {"al": [8, 6, -13], "ar": [8, 6, 13], "kl": [1, 0, 0.35], "kr": [1, 0, 0.35], "p": [4, 88, 0], "hl": [40, -10, 0], "hr": [40, -10, 0]},
+    "keys": [
+      {"label": "Sit back", "sec": 3, "breath": "in", "work": true, "pose": {"p": [-24, 54, 0], "r": 62, "n": 4, "hl": [42, 14, 0], "hr": [42, 14, 0]}},
+      {"label": "Touch", "sec": 1, "breath": "easy", "pose": {"p": [-24, 53, 0], "r": 62, "n": 4, "hl": [42, 14, 0], "hr": [42, 14, 0]}},
+      {"label": "Stand", "sec": 2, "breath": "out", "work": true, "pose": {}}
+    ],
+    "wrong": {"kl": [1, 0, -0.7], "kr": [1, 0, -0.7]}
+  },
+  "goblet-squat": {
+    "view2": "front",
+    "hands": "body",
+    "props": [{"t": "weight", "at": "hands"}],
+    "glow": ["quads", "glutes"],
+    "base": {"al": [8, 6, -13], "ar": [8, 6, 13], "kl": [1, 0, 0.35], "kr": [1, 0, 0.35], "p": [4, 88, 0], "hl": [20, -10, -13], "hr": [20, -10, -13], "el": [-0.2, -1, 0.2], "er": [-0.2, -1, 0.2]},
+    "keys": [
+      {"label": "Down", "sec": 3, "breath": "in", "work": true, "pose": {"p": [-17, 42, 0], "r": 68, "n": 2}},
+      {"label": "Pause", "sec": 1, "breath": "easy", "pose": {"p": [-17, 42, 0], "r": 68, "n": 2}},
+      {"label": "Up", "sec": 2, "breath": "out", "work": true, "pose": {}}
+    ],
+    "wrong": {"kl": [1, 0, -0.7], "kr": [1, 0, -0.7], "b": -16}
+  },
+  "hip-hinge": {
+    "view2": "front",
+    "hands": "body",
+    "glow": ["hamstrings", "glutes", "lowBack"],
+    "base": {"al": [0, 6, -11], "ar": [0, 6, 11], "p": [0, 88, 0], "hl": [6, -52, 0], "hr": [6, -52, 0]},
+    "keys": [
+      {"label": "Hips back", "sec": 3, "breath": "in", "work": true, "pose": {"p": [-19, 82, 0], "r": 36, "n": 6, "hl": [38, -36, 0], "hr": [38, -36, 0]}},
+      {"label": "Pause", "sec": 1, "breath": "easy", "pose": {"p": [-19, 82, 0], "r": 36, "n": 6, "hl": [38, -36, 0], "hr": [38, -36, 0]}},
+      {"label": "Stand tall", "sec": 2, "breath": "out", "work": true, "pose": {}}
+    ],
+    "wrong": {"b": -34, "l": -16}
+  },
+  "walk": {
+    "view2": "front",
+    "hands": "body",
+    "glow": ["glutes", "calves"],
+    "base": {"p": [0, 87, 0], "el": [-1, -0.6, 0.2], "er": [-1, -0.6, 0.2]},
+    "keys": [
+      {"label": "Step", "sec": 1, "breath": "in", "work": true, "pose": {"ar": [0, 6, 9], "al": [4, 16, -9], "fl": -20, "fr": 0}},
+      {"label": "Step", "sec": 1, "breath": "in", "work": true, "pose": {"ar": [-26, 10, 9], "al": [26, 6, -9], "fr": -30, "fl": 8, "hr": [22, -46, 5], "hl": [-20, -47, 5]}},
+      {"label": "Step", "sec": 1, "breath": "out", "work": true, "pose": {"al": [0, 6, -9], "ar": [4, 16, 9], "fr": -20, "fl": 0}},
+      {"label": "Step", "sec": 1, "breath": "out", "work": true, "pose": {"ar": [26, 6, 9], "al": [-26, 10, -9], "fr": 8, "fl": -30, "hl": [22, -46, 5], "hr": [-20, -47, 5]}}
+    ],
+    "wrong": {"b": -18, "n": -26}
+  },
+  "suitcase-carry": {
+    "view2": "front",
+    "hands": "body",
+    "mirror": true,
+    "props": [{"t": "weight", "at": "handR"}],
+    "glow": ["obliques", "upperTraps"],
+    "base": {"p": [0, 87, 0]},
+    "keys": [
+      {"label": "Step", "sec": 1, "breath": "in", "work": true, "pose": {"ar": [0, 6, 9], "al": [4, 16, -9], "fl": -20, "fr": 0}},
+      {"label": "Step", "sec": 1, "breath": "in", "work": true, "pose": {"ar": [-26, 10, 9], "al": [26, 6, -9], "fr": -30, "fl": 8}},
+      {"label": "Step", "sec": 1, "breath": "out", "work": true, "pose": {"al": [0, 6, -9], "ar": [4, 16, 9], "fr": -20, "fl": 0}},
+      {"label": "Step", "sec": 1, "breath": "out", "work": true, "pose": {"ar": [26, 6, 9], "al": [-26, 10, -9], "fr": 8, "fl": -30}}
+    ],
+    "wrong": {"q": -10, "w": -14}
+  }
+}

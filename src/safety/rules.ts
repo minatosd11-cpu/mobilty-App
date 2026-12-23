@@ -19,3 +19,8 @@ export function redFlagResult(answers: Answers): RedFlagResult {
 export function needsRedFlagCheck(painScore: number): boolean {
   return painScore >= 7;
 }
+
+/** Pain of 6 or more, or discomfort that lasted over 24 hours, turns any session into the gentle one. */
+export function sessionAfterCheck<K extends string>(asked: K, painScore: number, lastedOver24h: boolean): K | 'gentle' {
+  return painScore >= 6 || lastedOver24h ? 'gentle' : asked;
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "cva", "name": "Neck angle (CVA)", "unit": "°", "better": "up", "input": "photo", "alignment": true,
+    "noise": 2, "clear": 5, "band": [50, 60],
+    "how": ["Take a side photo, standing relaxed.", "Mark the ear and the bone at the base of your neck (C7).", "The app measures the angle to a level line."],
+    "note": "Many trials use less than 50° as the sign of a forward head. One phone study needed a change of about 5° to be sure it is real.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7559098"
+  },
+  {
+    "id": "shoulder-angle", "name": "Forward shoulder angle", "unit": "°", "better": "down", "input": "photo", "alignment": true,
+    "noise": 2, "clear": 5, "band": [30, 52],
+    "how": ["Use the same side photo.", "Mark C7 and the tip of the shoulder.", "The app measures the angle to an upright line."],
+    "note": "One study counts 52° or more as forward shoulders. Photo angles move by a few degrees between tries.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11803387/"
+  },
+  {
+    "id": "pelvic-tilt", "name": "Pelvic tilt (estimate)", "unit": "°", "better": "down", "input": "photo", "alignment": true,
+    "noise": 2, "clear": 5, "band": [3, 22],
+    "how": ["Wear tight clothes for the side photo.", "Mark the bony point at the front of the hip, then the one at the back.", "The app measures the slope between them."],
+    "note": "This is a rough estimate. Healthy people measured between 3° and 22°, partly because bones differ, so only compare with yourself.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565125"
+  },
+  {
+    "id": "wall-distance", "name": "Head-to-wall distance", "unit": "cm", "better": "down", "input": "number", "alignment": true,
+    "noise": 0.5, "clear": 1.5, "band": [0, 2],
+    "how": ["Stand with heels, hips and upper back on a wall.", "Look straight ahead and keep your chin level.", "Measure from the back of your head to the wall."],
+    "note": "Expert consensus. Closer to 0 usually means a straighter upper back."
+  },
+  {
+    "id": "pec-length", "name": "Shoulder-to-floor distance", "unit": "cm", "better": "down", "input": "number", "alignment": true,
+    "noise": 0.5, "clear": 1, "band": [0, 2.5],
+    "how": ["Lie on your back on the floor, arms by your sides, relaxed.", "Do not press the shoulders down.", "Measure from the back tip of the shoulder to the floor."],
+    "note": "One trial counts more than 2.5 cm as a tight chest muscle. People in it changed by 2 to 3 cm in 3 weeks.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9956189/"
+  },
+  {
+    "id": "chin-tuck-hold", "name": "Chin tuck hold", "unit": "s", "better": "up", "input": "timer", "alignment": false,
+    "noise": 3, "clear": 10, "band": null,
+    "how": ["Lie on your back and tuck the chin.", "Lift the head 2 cm and start the timer.", "Stop when the chin pokes out or you feel more than mild discomfort."],
+    "note": "Expert consensus. Compare only with your own earlier results."
+  },
+  {
+    "id": "plank-hold", "name": "Plank hold", "unit": "s", "better": "up", "input": "timer", "alignment": false,
+    "noise": 5, "clear": 15, "band": null,
+    "how": ["Forearm plank, body in one line.", "Start the timer.", "Stop when your hips sag or your form breaks."],
+    "note": "Expert consensus. Compare only with your own earlier results."
+  },
+  {
+    "id": "toe-touch", "name": "Fingertips to floor", "unit": "cm", "better": "down", "input": "number", "alignment": false,
+    "noise": 2, "clear": 5, "band": [0, 5],
+    "how": ["Stand with straight knees.", "Bend forward slowly.", "Measure from your fingertips to the floor. Touching the floor is 0."],
+    "note": "Expert consensus. This also depends on arm and leg length."
+  },
+  {
+    "id": "mobility-score", "name": "Mobility score", "unit": "/10", "better": "up", "input": "score", "alignment": false,
+    "noise": 1, "clear": 2, "band": [7, 10],
+    "how": ["Try each move once, slowly.", "0 = cannot do it, 1 = partly, 2 = easy."],
+    "items": ["Deep squat with your heels down", "Touch your toes with straight knees", "Touch your hands behind your back", "Sit in the 90/90 position without support", "Front knee to a wall with the foot 10 cm away, heel down"],
+    "itemMax": 2,
+    "note": "Our own short test, not a validated score."
+  },
+  {
+    "id": "function", "name": "Daily function", "unit": "/100", "better": "up", "input": "score", "alignment": false,
+    "noise": 10, "clear": 20, "band": [80, 100],
+    "how": ["Think about the last week.", "Score each activity: 0 = could not do it, 10 = no problem."],
+    "items": ["Sitting for 30 minutes", "Bending to pick something up", "Walking for 30 minutes", "Sleeping through the night", "Your normal work or housework"],
+    "itemMax": 10,
+    "note": "Our own short check, not a validated questionnaire."
+  },
+  {
+    "id": "pain", "name": "Pain", "unit": "/10", "better": "down", "input": "auto", "alignment": false,
+    "noise": 1, "clear": 2, "band": [0, 3],
+    "how": ["Comes from your pain log and the check before each session."],
+    "note": "For low back pain, a drop of about 2 points is often used as a meaningful change.",
+    "source": "https://research.vu.nl/en/publications/interpreting-change-scores-for-pain-and-functional-status-in-low-/"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "classes": [
+    { "id": "iron-spine", "name": "Iron Spine", "text": "Strength path. One more strength exercise in every full session." },
+    { "id": "wind-walker", "name": "Wind Walker", "text": "Mobility path. One more mobility exercise in every full session." },
+    { "id": "stone-sentinel", "name": "Stone Sentinel", "text": "Endurance path. Holds are 10 seconds longer, up to 40 seconds." }
+  ],
+  "titles": [
+    { "id": "awakened", "name": "The Awakened", "text": "Finish your first session" },
+    { "id": "steady", "name": "Steady Hand", "text": "10 active days" },
+    { "id": "unbroken", "name": "Unbroken", "text": "30 active days" },
+    { "id": "gatekeeper", "name": "Gate Breaker", "text": "Clear your first weekly dungeon" },
+    { "id": "stood-tall", "name": "The One Who Stood Tall", "text": "First real gain in neck angle" },
+    { "id": "aligned", "name": "Straight Path", "text": "Reach Alignment 5" },
+    { "id": "boss", "name": "Shadow Breaker", "text": "Defeat a boss" },
+    { "id": "returner", "name": "The Returner", "text": "Finish a recovery quest" },
+    { "id": "listener", "name": "Wise Listener", "text": "Choose the easier version when something hurts" },
+    { "id": "ninety", "name": "Ninety Nights", "text": "Reach day 90" }
+  ],
+  "loot": [
+    { "id": "theme-ember", "kind": "theme", "name": "Ember window", "color": "#ff9d4d" },
+    { "id": "theme-jade", "kind": "theme", "name": "Jade window", "color": "#3fe0a0" },
+    { "id": "theme-violet", "kind": "theme", "name": "Violet window", "color": "#b18cff" },
+    { "id": "theme-rose", "kind": "theme", "name": "Rose window", "color": "#ff7eb6" },
+    { "id": "aura-frost", "kind": "aura", "name": "Frost aura", "color": "#7fd8ff" },
+    { "id": "aura-gold", "kind": "aura", "name": "Gold aura", "color": "#ffd76a" },
+    { "id": "aura-storm", "kind": "aura", "name": "Storm aura", "color": "#9a8cff" },
+    { "id": "skin-ash", "kind": "skin", "name": "Ash suit", "color": "#4a4f5c" },
+    { "id": "skin-crimson", "kind": "skin", "name": "Crimson suit", "color": "#6b2233" },
+    { "id": "skin-forest", "kind": "skin", "name": "Forest suit", "color": "#1f4d3a" }
+  ]
+}

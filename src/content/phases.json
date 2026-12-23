@@ -1,0 +1,7 @@
+[
+  { "id": "awakening", "name": "Awakening", "from": 1, "to": 14, "expect": "You learn the movements. Many people feel looser and more aware.", "focus": "Keep it easy. Learn the form first." },
+  { "id": "first-signs", "name": "First signs", "from": 15, "to": 42, "expect": "Strength and endurance go up. Many people see the first angle changes, and most trials see change by week 4 to 8.", "focus": "Re-test on day 28. Load goes up when it feels right." },
+  { "id": "habit-lock", "name": "Habit lock", "from": 43, "to": 66, "expect": "The routine starts to feel automatic. The middle value in one study was 66 days, with a range of 18 to 254.", "focus": "Fewer reminders. Your class quest opens on day 45." },
+  { "id": "consolidation", "name": "Consolidation", "from": 67, "to": 90, "expect": "For many people the gains settle in.", "focus": "Final re-test on day 90, then your before and after." },
+  { "id": "maintenance", "name": "Maintenance", "from": 91, "to": null, "expect": "Many people keep their gains with 2 to 3 sessions a week.", "focus": "Start New Game+ or add a second target." }
+]

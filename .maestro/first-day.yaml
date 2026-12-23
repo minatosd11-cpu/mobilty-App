@@ -1,0 +1,41 @@
+# From install to the first finished session, without a network.
+appId: app.align.personal
+---
+- setAirplaneMode: enabled
+- launchApp:
+    clearState: true
+    permissions: { all: deny }
+- extendedWaitUntil: { visible: "Begin", timeout: 60000 }
+- tapOn: "Begin"
+- scrollUntilVisible: { element: "Next" }
+- tapOn: "Next"
+- extendedWaitUntil: { visible: ".*Warning signs", timeout: 10000 }
+- scrollUntilVisible: { element: "Next" }
+- tapOn: "Next"
+- tapOn: "Rounded shoulders"
+- tapOn: "Low back pain"
+- scrollUntilVisible: { element: "Next" }
+- tapOn: "Next"
+- tapOn: "Skip for now"
+- extendedWaitUntil: { visible: "Don.t allow|Day 1", timeout: 15000 }
+- tapOn: { text: "Don.t allow", optional: true }
+- extendedWaitUntil: { visible: "Day 1", timeout: 15000 }
+- takeScreenshot: today
+- tapOn: ".*5-minute version"
+- tapOn: "1"
+- tapOn: "Continue"
+- scrollUntilVisible: { element: "Start" }
+- tapOn: "Start"
+- extendedWaitUntil: { visible: "Pause", timeout: 15000 }
+- takeScreenshot: exercise
+- repeat:
+    while: { notVisible: "Back to today" }
+    times: 60
+    commands:
+      - runFlow: { when: { visible: "Skip wait" }, commands: [{ tapOn: { text: "Skip wait", optional: true, waitToSettleTimeoutMs: 300 } }] }
+      - runFlow: { when: { visible: "Done" }, commands: [{ tapOn: { text: "Done", optional: true, waitToSettleTimeoutMs: 300 } }] }
+      - runFlow: { when: { visible: "Right" }, commands: [{ tapOn: { text: "Right", optional: true } }] }
+- assertVisible: ".*XP"
+- takeScreenshot: reward
+- tapOn: "Back to today"
+- assertVisible: ".*1-day streak.*"

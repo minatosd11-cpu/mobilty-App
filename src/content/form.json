@@ -1,0 +1,11 @@
+{
+  "chair-squat": { "camera": "Side view, whole body in the picture.", "joint": ["hip", "knee", "ankle"], "rest": 155, "work": 115, "checks": [{ "trunkMax": 60, "text": "Chest up a little" }] },
+  "goblet-squat": { "camera": "Side view, whole body in the picture.", "joint": ["hip", "knee", "ankle"], "rest": 155, "work": 105, "checks": [{ "trunkMax": 55, "text": "Chest up a little" }] },
+  "hip-hinge": { "camera": "Side view, whole body in the picture.", "joint": ["shoulder", "hip", "knee"], "rest": 160, "work": 120, "checks": [{ "joint": ["hip", "knee", "ankle"], "min": 125, "text": "Bend the knees less, push the hips back" }] },
+  "glute-bridge": { "camera": "Phone on the floor, side view.", "joint": ["shoulder", "hip", "knee"], "rest": 140, "work": 162, "checks": [{ "joint": ["shoulder", "hip", "knee"], "max": 178, "text": "Do not lift higher than a straight line" }] },
+  "push-up-plus": { "camera": "Phone low, side view, whole body in the picture.", "joint": ["shoulder", "elbow", "wrist"], "rest": 150, "work": 105, "checks": [{ "joint": ["shoulder", "hip", "ankle"], "min": 155, "text": "Keep the hips in line" }] },
+  "wall-push-up-plus": { "camera": "Side view, whole body in the picture.", "joint": ["shoulder", "elbow", "wrist"], "rest": 150, "work": 110, "checks": [{ "joint": ["shoulder", "hip", "ankle"], "min": 155, "text": "Keep the hips in line" }] },
+  "band-row": { "camera": "Side view, from the knees up.", "joint": ["shoulder", "elbow", "wrist"], "rest": 145, "work": 95, "checks": [{ "trunkMax": 20, "text": "Sit tall, do not lean back" }] },
+  "rkc-plank": { "camera": "Phone low, side view, whole body in the picture.", "joint": ["shoulder", "hip", "ankle"], "rest": 140, "work": 158, "hold": true, "checks": [{ "joint": ["shoulder", "hip", "ankle"], "min": 158, "text": "Hips in line, squeeze the glutes" }] },
+  "knee-plank": { "camera": "Phone low, side view, whole body in the picture.", "joint": ["shoulder", "hip", "knee"], "rest": 135, "work": 155, "hold": true, "checks": [{ "joint": ["shoulder", "hip", "knee"], "min": 155, "text": "Hips in line, squeeze the glutes" }] }
+}

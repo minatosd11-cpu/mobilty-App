@@ -1,0 +1,13 @@
+# Data is still there after the app is closed, and the other tabs open.
+appId: app.align.personal
+---
+- launchApp: { stopApp: true, permissions: { all: allow } }
+- extendedWaitUntil: { visible: ".*1-day streak.*", timeout: 30000 }
+- tapOn: "Train"
+- assertVisible: ".*Skill tree"
+- tapOn: "Progress"
+- assertVisible: ".*This week"
+- takeScreenshot: progress
+- tapOn: "Player"
+- assertVisible: "STR"
+- takeScreenshot: player

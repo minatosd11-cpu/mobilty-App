@@ -5,6 +5,7 @@ import {
   screeningResult,
   redFlagResult,
   needsRedFlagCheck,
+  sessionAfterCheck,
 } from './rules.ts';
 
 test('screening: all "no" is clear', () => {
@@ -27,4 +28,10 @@ test('pain 7+ shows the red-flag list; 6 does not', () => {
   assert.equal(needsRedFlagCheck(6), false);
   assert.equal(needsRedFlagCheck(7), true);
   assert.equal(needsRedFlagCheck(10), true);
+});
+
+test('pain 6+ or discomfort over 24 hours always gives the gentle session', () => {
+  assert.equal(sessionAfterCheck('full', 5, false), 'full');
+  assert.equal(sessionAfterCheck('full', 6, false), 'gentle');
+  assert.equal(sessionAfterCheck('dungeon', 0, true), 'gentle');
 });
