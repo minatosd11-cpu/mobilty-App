@@ -1,0 +1,72 @@
+# Checks the code, builds an installable Android app (APK), and tries that same file on an emulator.
+# Download: open the run, then "Artifacts" at the bottom.
+name: Android app
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17, cache: gradle }
+      - run: npm ci
+      - run: npx expo prebuild --platform android --no-install
+        env: { CI: 1 }
+      # x86_64 is only there so the emulator can run the same file.
+      - name: Build
+        working-directory: android
+        run: |
+          set -o pipefail
+          ./gradlew :app:assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,x86_64 2>&1 | tee ../build.log || {
+            grep -aE -A6 "What went wrong|error:|FAILURE|e: " ../build.log | head -c 3500 | sed ':a;N;$!ba;s/%/%25/g;s/\n/%0A/g;s/^/::error title=Build::/'
+            exit 1
+          }
+          cp app/build/outputs/apk/release/app-release.apk ../ALIGN.apk
+          echo "::notice title=APK::$(du -m ../ALIGN.apk | cut -f1) MB"
+      - uses: actions/upload-artifact@v4
+        with: { name: ALIGN-android-app, path: ALIGN.apk }
+
+  emulator:
+    needs: apk
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: ALIGN-android-app }
+      - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - run: curl -fsSL https://get.maestro.mobile.dev | bash
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back virtualscene -camera-front emulated
+          script: bash .maestro/run.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: emulator-screens, path: screens }

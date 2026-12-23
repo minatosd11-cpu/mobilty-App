@@ -1,0 +1,20 @@
+# The body tracking runs inside the app, and a photo is saved to the app's own folder.
+appId: app.align.personal
+---
+- launchApp: { stopApp: true, permissions: { all: allow } }
+- extendedWaitUntil: { visible: "Train", timeout: 30000 }
+- tapOn: "Train"
+- scrollUntilVisible: { element: "Glute bridge.*", timeout: 60000 }
+- tapOn: "Glute bridge.*"
+- scrollUntilVisible: { element: "Camera form check" }
+- tapOn: "Camera form check"
+- extendedWaitUntil: { visible: "I cannot see you fully.*|Looking good", timeout: 90000 }
+- takeScreenshot: form-check
+- launchApp: { stopApp: true }
+- extendedWaitUntil: { visible: "Progress", timeout: 30000 }
+- tapOn: "Progress"
+- scrollUntilVisible: { element: "Take a side photo", timeout: 60000 }
+- tapOn: "Take a side photo"
+- scrollUntilVisible: { element: "Take now" }
+- tapOn: "Take now"
+- extendedWaitUntil: { visible: "Take a side photo", timeout: 30000 }
