@@ -71,7 +71,10 @@ export default function FormCheck() {
           }} />
         </>
       ) : (
-        <Button label="Allow the camera" onPress={ask} />
+        <>
+          <Button label="Allow the camera" onPress={ask} />
+          {permission?.status === 'denied' && <Body tone="warn">No camera access here. You can train without it.</Body>}
+        </>
       )}
       <Small>The video stays on this device and is not saved. The check only sees big form breaks. It is no medical assessment.</Small>
     </Screen>
