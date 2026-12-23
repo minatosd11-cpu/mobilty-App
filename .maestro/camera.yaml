@@ -4,9 +4,9 @@ appId: app.align.personal
 - launchApp: { stopApp: true, permissions: { all: allow } }
 - extendedWaitUntil: { visible: "Train", timeout: 30000 }
 - tapOn: "Train"
-- scrollUntilVisible: { element: "Glute bridge.*", timeout: 60000, centerElement: true }
+- scrollUntilVisible: { element: "Glute bridge ›", timeout: 60000, centerElement: true }
 - waitForAnimationToEnd: { timeout: 5000 }
-- tapOn: { text: "Glute bridge.*", retryTapIfNoChange: true }
+- tapOn: { text: "Glute bridge ›", retryTapIfNoChange: true }
 - extendedWaitUntil: { visible: ".*How to do it|2 × 12 reps", timeout: 15000 }
 - takeScreenshot: exercise-card
 - scrollUntilVisible: { element: "Camera form check", centerElement: true }
