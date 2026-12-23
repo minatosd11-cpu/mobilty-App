@@ -10,7 +10,7 @@ import { usePlayer, type Rewards } from '../../state/player';
 
 /** Today: the daily quest first, then anything that is open right now. */
 export default function Home() {
-  const { player: p, quest, profile, settings, save, tickTask, finishSession } = usePlayer();
+  const { player: p, quest, profile, measurements, settings, save, tickTask, finishSession } = usePlayer();
   const say = useWords();
   const [reward, setReward] = useState<Rewards | null>(null);
   const [now, setNow] = useState(Date.now());
@@ -21,7 +21,9 @@ export default function Home() {
 
   const phase = phaseFor(p.day);
   const session = quest.tasks.find((t) => t.id === 'session')!;
-  const deskMinutes = settings.deskSince === null ? null : Math.floor((now - settings.deskSince) / 60000);
+  const deskMinutes = settings.deskSince === null ? null : Math.max(0, Math.floor((now - settings.deskSince) / 60000));
+  const first = measurements.length === 0;
+  const boss = !!p.retest?.boss && !first;
   const full = quest.kind === 'full' && p.main === 'full';
 
   return (
@@ -31,7 +33,7 @@ export default function Home() {
         <Body>
           {say(`Rank ${p.rank} · `, '')}
           {p.streak.current}-day streak
-          {say(` · ${p.streak.shieldsLeft} shield this week`, '')}
+          {say(` · ${p.streak.shieldsLeft} shield${p.streak.shieldsLeft === 1 ? '' : 's'} left this week`, '')}
         </Body>
         <Small>
           {phase.name}: {phase.expect}
@@ -76,15 +78,15 @@ export default function Home() {
       </Panel>
 
       {p.retest && (
-        <Panel title={p.retest.boss ? say('Boss Battle', 'Re-test') : p.retest.day === 1 ? 'First measurements' : 'Re-test'} tone="warn">
+        <Panel title={boss ? say('Boss Battle', 'Re-test') : first ? 'First measurements' : 'Re-test'} tone="warn">
           <Body>
-            {p.retest.boss
+            {boss
               ? say('A boss blocks the road. Beat your own earlier numbers to defeat it.', 'Time to compare with your earlier numbers.')
-              : p.retest.day === 1
+              : first
                 ? 'Measure where you start. Every later result is compared to this.'
-                : 'Two weeks have passed. Measure again.'}
+                : 'It is time to measure again.'}
           </Body>
-          <Button label={p.retest.boss ? say('Enter the battle', 'Start') : 'Start'} onPress={() => router.push('/retest')} />
+          <Button label={boss ? say('Enter the battle', 'Start') : 'Start'} onPress={() => router.push('/retest')} />
           <Small>There is no deadline. It waits for you.</Small>
         </Panel>
       )}

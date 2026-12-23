@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Redirect } from 'expo-router';
 import { Tabs } from 'expo-router/js-tabs';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 import { colors, useAccent } from '../../components/ui';
 import { usePlayer } from '../../state/player';
@@ -26,6 +27,7 @@ function TabIcon({ d, focused }: { d: string; focused: boolean }) {
 /** The four main tabs. Training is locked while a red flag is reported. */
 export default function TabsLayout() {
   const accent = useAccent();
+  const { bottom } = useSafeAreaInsets();
   const { profile, settings } = usePlayer();
   if (!profile.onboardedAt) return <Redirect href="/" />;
   if (profile.redFlags === 'blocked') return <Redirect href="/blocked" />;
@@ -35,7 +37,8 @@ export default function TabsLayout() {
         headerShown: false,
         tabBarActiveTintColor: accent,
         tabBarInactiveTintColor: colors.muted,
-        tabBarStyle: { backgroundColor: '#0a1222', borderTopColor: '#1d2c4a' },
+        tabBarStyle: { backgroundColor: '#0a1222', borderTopColor: '#1d2c4a', height: 56 + bottom },
+        tabBarItemStyle: { paddingVertical: 2 },
         sceneStyle: { backgroundColor: colors.bg },
       }}
     >

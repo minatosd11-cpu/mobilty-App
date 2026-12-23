@@ -32,7 +32,7 @@ html = html
   .replace(/\.\/_expo\//g, './web/')
   .replace(
     '<title>ALIGN</title>',
-    '<title>ALIGN preview</title>\n<meta name="claude:search" content="Browser preview of the ALIGN posture and mobility app. Walk through safety onboarding, warning-sign check, path choice and the pain log. Dark phone-style screens with System-style headings.">',
+    '<title>ALIGN preview</title>\n<meta name="claude:search" content="Browser preview of the ALIGN posture and mobility training app. Do safety questions, guided workouts with animated figures, daily quests, measurements, progress charts and a pain log. Dark phone-style screens with glowing blue System windows, like a role-playing game status screen.">',
   );
 fs.writeFileSync(path.join(out, 'index.html'), html);
 

@@ -75,3 +75,6 @@ export function stuckMetrics(metrics: Metric[], all: Measurement[], start: strin
     return s.length > 1 && last && daysBetween(start, last.date) + 1 >= 28 && gain(m, s[0].value, last.value) < m.noise;
   });
 }
+
+/** 14 cm, 50°, 3/10. */
+export const withUnit = (value: number, unit: string) => `${value}${/^[°/]/.test(unit) ? '' : ' '}${unit}`;

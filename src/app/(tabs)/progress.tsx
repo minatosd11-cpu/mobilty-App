@@ -5,14 +5,14 @@ import { LineChart } from '../../components/LineChart';
 import { Body, Button, Panel, Row, Screen, Small, useAccent, useWords } from '../../components/ui';
 import { content, metric, metrics, phases } from '../../content';
 import { addDays, daysBetween, niceDate, weekOf } from '../../game/dates';
-import { gain, stuckMetrics, verdict, type Metric } from '../../measure/measure';
+import { gain, stuckMetrics, verdict, withUnit, type Metric } from '../../measure/measure';
 import { usePlayer } from '../../state/player';
 
 const WORDS = {
   clear: 'Clear improvement since the start.',
   small: 'A small improvement. Part of it may be measuring error.',
   same: 'No real change yet. Many people notice change in 4–8 weeks.',
-  down: 'Lower than at the start. One result can be off, so look at the next one too.',
+  down: 'Not as good as at the start. One result can be off, so look at the next one too.',
 };
 
 /** Charts, photos, weekly plan and the 90-day timeline. */
@@ -48,7 +48,7 @@ export default function Progress() {
             <Body>
               {p.adherence.done} of {p.adherence.planned} main sessions
             </Body>
-            <Small>{p.activeDates.length} active days in total{walkWeek ? ` · ${walkWeek} min walked this week` : ''}</Small>
+            <Small>{p.activeDates.length} active {p.activeDates.length === 1 ? 'day' : 'days'} in total{walkWeek ? ` · ${walkWeek} min walked this week` : ''}</Small>
           </View>
         </Row>
       </Panel>
@@ -71,8 +71,7 @@ export default function Progress() {
             <LineChart points={rows.map((r) => ({ day: dayOf(r.date), value: r.value, label: niceDate(r.date) }))} unit={m.unit} band={m.band} range={id === 'pain' ? [0, 10] : undefined} />
             {rows.length > 1 && id !== 'pain' && (
               <Body>
-                {gain(m, first.value, last!.value) >= 0 ? 'Better by' : 'Down by'} {Math.abs(gain(m, first.value, last!.value))}
-                {m.unit.replace(/^\/.*/, ' points')}. {WORDS[verdict(m, first.value, last!.value)]}
+                {gain(m, first.value, last!.value) >= 0 ? 'Better by' : 'Behind by'} {withUnit(Math.abs(gain(m, first.value, last!.value)), m.unit.replace(/^\/.*/, 'points'))}. {WORDS[verdict(m, first.value, last!.value)]}
               </Body>
             )}
             <Small>

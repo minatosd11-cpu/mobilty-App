@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import Svg, { Circle, Line, Path, Rect, Text as SvgText } from 'react-native-svg';
+import { withUnit } from '../measure/measure';
 import { Back, Body, Small, colors, useAccent } from './ui';
 
 export type ChartPoint = { day: number; value: number; label: string };
@@ -17,7 +18,7 @@ export function LineChart({ points, unit, band, range }: { points: ChartPoint[];
 
   const values = [...points.map((p) => p.value), ...(range ?? band ?? [])];
   const pad = (Math.max(...values) - Math.min(...values) || 2) * 0.12;
-  const lo = range ? range[0] : Math.max(0, Math.min(...values) - pad), hi = range ? range[1] : Math.max(...values) + pad;
+  const lo = range ? range[0] : Math.min(...values) < 0 ? Math.min(...values) - pad : Math.max(0, Math.min(...values) - pad), hi = range ? range[1] : Math.max(...values) + pad;
   const lastDay = Math.max(90, ...points.map((p) => p.day));
   const x = (d: number) => M.left + ((d - 1) / (lastDay - 1)) * (w - M.left - M.right);
   const y = (v: number) => M.top + (1 - (v - lo) / (hi - lo)) * (H - M.top - M.bottom);
@@ -27,16 +28,15 @@ export function LineChart({ points, unit, band, range }: { points: ChartPoint[];
   return (
     <View style={{ gap: 6 }}>
       <Body>
-        {shown.label}: {shown.value}
-        {unit}
+        {shown.label}: {withUnit(shown.value, unit)}
       </Body>
       <Pressable
-        onLayout={(e) => setW(e.nativeEvent.layout.width)}
+        onLayout={(e) => setW(e.nativeEvent.layout.width || 320)}
         onPress={(e) => {
           const at = e.nativeEvent.locationX;
           setPicked(points.reduce((best, p, i) => (Math.abs(x(p.day) - at) < Math.abs(x(points[best].day) - at) ? i : best), 0));
         }}
-        accessibilityLabel={`Chart with ${points.length} measurements, latest ${points.at(-1)!.value}${unit}`}
+        accessibilityLabel={`Chart with ${points.length} measurements, latest ${withUnit(points.at(-1)!.value, unit)}`}
       >
         <View pointerEvents="none">
           <Svg width={w} height={H}>
@@ -65,8 +65,7 @@ export function LineChart({ points, unit, band, range }: { points: ChartPoint[];
       {table &&
         points.map((p, i) => (
           <Small key={i}>
-            {p.label} (day {p.day}): {p.value}
-            {unit}
+            {p.label} (day {p.day}): {withUnit(p.value, unit)}
           </Small>
         ))}
     </View>

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
-import { Image, View } from 'react-native';
+import { View } from 'react-native';
 import type { Marks } from '../db/db';
+import { imageRatio } from '../system/image-ratio';
 import { asDataUrl } from '../system/photo-store';
 import { marksFrom } from './pose';
 import { PoseHost } from './PoseHost';
@@ -26,8 +27,7 @@ export function useDetectedMarks(uri: string | null) {
             if (m.t === 'error') setState('done');
             if (m.t !== 'marks') return;
             if (m.points) {
-              const { width, height } = await Image.getSize(uri);
-              setMarks(marksFrom(m.points, height / width));
+              setMarks(marksFrom(m.points, await imageRatio(uri)));
             }
             setState('done');
           }}

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Image, Text, TextInput, View } from 'react-native';
+import { Text, TextInput, View } from 'react-native';
 import { router } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { PhotoCapture } from '../components/PhotoCapture';
@@ -8,9 +8,10 @@ import { Back, Body, Button, Chip, Panel, Row, Screen, Small, colors, useAccent,
 import { metrics, testMetrics } from '../content';
 import { addXp, saveMeasurement, setPhotoMarks, type Marks, type Photo } from '../db/db';
 import { XP } from '../game/rules';
-import { bossResult, type Metric } from '../measure/measure';
+import { bossResult, withUnit, type Metric } from '../measure/measure';
 import { usePlayer } from '../state/player';
 import { useFeedback } from '../system/feedback';
+import { imageRatio } from '../system/image-ratio';
 import { photoUri } from '../system/photo-store';
 import { useDetectedMarks } from '../pose/useDetectedMarks';
 
@@ -38,28 +39,28 @@ export default function Retest() {
     const entries = Object.entries(all);
     if (entries.length === 0) return router.back();
     const due = player.retest;
+    const first = measurements.length === 0;
     for (const [id, value] of entries) await saveMeasurement(db, id, value);
-    if (due) await addXp(db, XP.boss, due.boss ? 'boss' : 're-test');
+    if (due) await addXp(db, XP.boss, due.boss && !first ? 'boss' : 're-test');
     const now = [
       ...measurements.filter((m) => m.date !== player.today || !(m.metric in all)),
       ...entries.map(([metric, value]) => ({ metric, value, date: player.today })),
     ];
     await refresh();
     fx.chime();
-    setResult({ rows: bossResult(metrics, now, player.today), boss: !!due?.boss, first: measurements.length === 0 });
+    setResult({ rows: bossResult(metrics, now, player.today), boss: !!due?.boss && !first, first });
   }
 
   if (result) {
     const { rows, defeated } = result.rows;
     return (
       <Screen title={result.boss ? say(defeated ? 'Boss defeated' : 'The boss retreats', 'Results') : 'Results saved'}>
-        {result.first && <Body>This is your starting point. You will measure again on day 14.</Body>}
+        {result.first && <Body>This is your starting point. Later results are compared to it.</Body>}
         {rows.map((r) => (
           <View key={r.metric.id}>
             <Body bold>{r.metric.name}</Body>
             <Body tone={r.verdict === 'clear' || r.verdict === 'small' ? 'good' : undefined}>
-              {r.before} → {r.now}
-              {r.metric.unit} · {{ clear: 'clear improvement', small: 'small improvement', same: 'no real change', down: 'lower than last time' }[r.verdict]}
+              {r.before} → {withUnit(r.now, r.metric.unit)} · {{ clear: 'clear improvement', small: 'small improvement', same: 'no real change', down: 'not as good as last time' }[r.verdict]}
             </Body>
           </View>
         ))}
@@ -197,7 +198,7 @@ function Measure({ photo, marks, onSave }: { photo: Photo; marks: MarkId[]; onSa
   const [ratio, setRatio] = useState<number | null>(null);
   const auto = useDetectedMarks(photo.marks ? null : uri);
   useEffect(() => {
-    Image.getSize(uri).then((s) => setRatio(s.height / s.width));
+    imageRatio(uri).then(setRatio);
   }, [uri]);
 
   if (ratio === null || auto.state === 'busy')

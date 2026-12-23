@@ -30,7 +30,7 @@ export default function PlayerTab() {
     return (
       <Screen title="You">
         {paths}
-        <Body>Day {p.day} · {p.activeDates.length} active days</Body>
+        <Body>Day {p.day} · {p.activeDates.length} active {p.activeDates.length === 1 ? 'day' : 'days'}</Body>
         <Button label="Settings" kind="secondary" onPress={() => router.push('/settings')} />
       </Screen>
     );
